@@ -1,0 +1,98 @@
+# Hetzner facts. Mostly Hetzner's own claims, not verified. See src/facts.ts for the schema.
+name: Hetzner
+website: https://www.hetzner.com
+logo: hetzner
+color: "#d50c2d"
+
+privacy:
+  retention:
+    value: { days: 0 }
+    note: Hetzner says prompts and responses are not stored, on disk or in logs. Cached prompt prefixes are kept briefly in RAM and discarded automatically; billing and operational data are kept, without request content.
+    source: https://docs.hetzner.com/ai/inference-api/data-protection/
+    checked: 2026-12-01
+  zero_data_retention:
+    value: default
+    note: Applies to all customers with no setup needed. Also listed as "NA (Zero Data Retention)" for Inference in the TOMs annex of Hetzner's DPA.
+    source: https://docs.hetzner.com/ai/inference-api/overview/
+    checked: 2026-12-01
+  training:
+    value: never
+    note: Hetzner's own claim for prompts and responses, all customers. The AI Terms (sec. 4.1) still allow using input and output for security, troubleshooting and, for SaaS services, improving technical quality.
+    source: https://docs.hetzner.com/ai/inference-api/data-protection/
+    checked: 2026-12-01
+  dpa:
+    value: { available: true, subprocessors_url: https://www.hetzner.com/AV/subunternehmer.pdf }
+    note: Hetzner's standard Art. 28 GDPR DPA, concluded with a checkbox in the customer account; no individual DPAs. Its TOMs annex (v1.3, 1 Dec 2026) adds the Inference product. Subprocessor list is Hetzner-wide (Hetzner Finland Oy plus US and Singapore entities and colocation providers); no model vendors. Hetzner says requests are never sent to model developers.
+    source: https://docs.hetzner.com/general/general-terms-and-conditions/data-privacy-faq/
+    checked: 2026-12-01
+
+jurisdiction:
+  regions:
+    value:
+      - { country: DE }
+      - { country: FI }
+    note: The inference docs only say requests are processed exclusively on Hetzner's own servers in the EU and never leave Hetzner's infrastructure; no site or city is named. DE and FI are Hetzner's only EU locations (Falkenstein, Nuremberg, Helsinki); which of them serve inference is not stated.
+    source: https://docs.hetzner.com/ai/inference-api/data-protection/
+    checked: 2026-12-01
+  legal_entity:
+    value: { name: Hetzner Online GmbH, country: DE }
+    note: Industriestr. 25, 91710 Gunzenhausen; Ansbach Registration Office HRB 6089. Terms governed by German law.
+    source: https://www.hetzner.com/legal/legal-notice/
+    checked: 2026-12-01
+  parent_company:
+    value: { name: Hetzner Online GmbH, country: DE, us_cloud_act: false }
+    note: No parent company stated. Hetzner has a US subsidiary (Hetzner US LLC) for its US locations, listed as a subprocessor for those only.
+    source: https://www.hetzner.com/legal/legal-notice/
+    checked: 2026-12-01
+  certifications:
+    value: [ISO27001]
+    note: ISO/IEC 27001:2022 by SOCOTEC for Hetzner Online GmbH and Hetzner Finland Oy, covering the Nuremberg, Falkenstein and Helsinki parks. Company-wide, not specific to the inference service.
+    source: https://www.hetzner.com/unternehmen/zertifizierung/
+    checked: 2026-12-01
+
+sustainability:
+  renewable_energy:
+    value: { share: 100, backing: certificates }
+    note: Hetzner-wide claim. German sites on renewable power since 2008, Finland since 2018; the page publishes 2025-2026 hydropower certificates (naturenergie, EPD Hydro). No PPA or own generation stated.
+    source: https://www.hetzner.com/unternehmen/nachhaltigkeit/
+    checked: 2026-12-01
+  pue:
+    value: 1.13
+    note: 2025 annual average across German and Finnish sites; per-site range 1.10 to 1.16, sites not named. Hetzner's own figure.
+    source: https://docs.hetzner.com/general/others/sustainability-faqs/
+    checked: 2026-12-01
+  heat_reuse:
+    value: true
+    note: Waste heat warms offices and production rooms in the data centres only; no district heating.
+    source: https://www.hetzner.com/unternehmen/nachhaltigkeit/
+    checked: 2026-12-01
+
+operations:
+  sla:
+    value: {}
+    note: No SLA; run on a best-effort basis. An SLA for production-critical workloads can be requested through support. The general Terms only aim for 99.9% yearly network availability.
+    source: https://docs.hetzner.com/ai/inference-api/faq/
+    checked: 2026-12-01
+  status_page: https://status.hetzner.com/en
+  rate_limits:
+    value: 100 requests per minute per model per inference token, concurrent requests included; raise via support request. Monthly spending cap per token, EUR 1 to 20,000, default EUR 10. Max 20 tokens per account.
+    source: https://docs.hetzner.com/ai/inference-api/api-usage/limits/
+    checked: 2026-12-01
+  openai_compatible:
+    value: true
+    note: Supports /v1/chat/completions, /v1/responses, /v1/embeddings and /v1/models, plus Anthropic /v1/messages. No /v1/completions, files or batches.
+    source: https://docs.hetzner.com/ai/inference-api/api-usage/compatibility/
+    checked: 2026-12-01
+  billing:
+    value: { currency: EUR, entity: Hetzner Online GmbH, minimum_commitment: none }
+    note: Postpaid pay-as-you-go, billed monthly on the Hetzner invoice; no base fee, EUR 0.01 minimum per line item. Billed in EUR or USD depending on account currency. Entity per the page footer.
+    source: https://docs.hetzner.com/ai/inference-api/billing/
+    checked: 2026-12-01
+
+privacy_setup:
+  - id: sign_dpa
+    title: Conclude the Data Processing Agreement
+    how: In the Hetzner customer account (accounts.hetzner.com/account/dpa), fill in the data types and data subjects and tick "I agree to the agreement". It is not concluded automatically. The inference docs instead say to email data-protection@hetzner.com.
+    access: self_serve
+    source: https://docs.hetzner.com/general/general-terms-and-conditions/data-privacy-faq/
+    checked: 2026-12-01

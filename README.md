@@ -11,7 +11,7 @@
 
 ---
 
-A catalog of the AI models served by European providers (GreenPT, Regolo.ai, Infomaniak, Mistral). Prices are pulled from the provider APIs and normalized to USD per token. Each provider gets privacy and eco scores, and each chat model gets benchmark scores.
+A catalog of the AI models served by European providers (GreenPT, Regolo.ai, Infomaniak, Mistral, Hetzner). Prices are pulled from the provider APIs and normalized to USD per token. Each provider gets privacy and eco scores, and each chat model gets benchmark scores.
 
 ![The models table](docs/screenshots/home.png)
 
