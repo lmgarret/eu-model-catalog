@@ -15,6 +15,7 @@ models:
     license: Modified MIT
     open_weights: true
     hf: moonshotai/Kimi-K2.6
+    release_precision: int4
     epoch: Kimi K2.6
     lmarena: Kimi K2.6
     source: https://huggingface.co/moonshotai/Kimi-K2.6
@@ -24,6 +25,7 @@ models:
     license: Modified MIT
     open_weights: true
     hf: moonshotai/Kimi-K2.7-Code
+    release_precision: int4
     epoch: Kimi K2.7 Code
     source: https://huggingface.co/moonshotai/Kimi-K2.7-Code
     checked: 2026-10-22
@@ -32,6 +34,7 @@ models:
     license: Kimi K3 License
     open_weights: true
     hf: moonshotai/Kimi-K3
+    release_precision: mxfp4
     epoch: Kimi K3
     lmarena: Kimi K3 (Max)
     source: https://huggingface.co/moonshotai/Kimi-K3/blob/main/LICENSE

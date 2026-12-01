@@ -13,6 +13,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: openai/gpt-oss-120b
+    release_precision: mxfp4
     epoch: gpt-oss-120b
     lmarena: gpt-oss-120b
     source: https://huggingface.co/openai/gpt-oss-120b
@@ -22,6 +23,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: openai/gpt-oss-20b
+    release_precision: mxfp4
     epoch: gpt-oss-20b
     lmarena: gpt-oss-20b
     source: https://huggingface.co/openai/gpt-oss-20b
@@ -31,5 +33,6 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: openai/whisper-large-v3
+    release_precision: fp16
     source: https://huggingface.co/openai/whisper-large-v3
     checked: 2026-10-22

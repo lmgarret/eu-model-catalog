@@ -6,6 +6,8 @@
 #   lab (providers.yaml `lab`), an <org>/<name> model id, then a slug only one lab lists. Model
 #   keys and `aliases` are matched case-insensitively; quantization suffixes (-FP8...) are ignored.
 #   - license / open_weights: the weights' license; `hf` (Hugging Face repo) is checked at build time.
+#   - release_precision: the precision of the weights in `hf`, per its config.json (`quantization_config`,
+#     else `torch_dtype`). Hosts serving fewer bits are flagged on the site.
 #   - epoch / lmarena: the chat model's exact name in Epoch AI's Capabilities Index (`Model` column of
 #     https://epoch.ai/data/eci_scores.csv) and on LMArena's text leaderboard, for its benchmark
 #     scores. Name the variant that scores best (e.g. `GLM-5.3 (Max)`); leave out models they don't rate.
@@ -59,6 +61,7 @@ models:
     license: Modified MIT
     open_weights: true
     hf: mistralai/Mistral-Medium-3.5-128B
+    release_precision: fp8
     aliases: [mistral-medium-latest, mistral-medium-3, mistral-medium-3-5, mistral-medium-3.5, mistral-medium-3-5-26-04, mistral-medium-3.5-128b]
     epoch: Mistral Medium 3.5
     lmarena: Mistral Medium 3.5
@@ -85,6 +88,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Mistral-Small-4-119B-2603
+    release_precision: fp8
     aliases: [mistral-small-latest, mistral-small-4-0-26-03, mistral-small-4-119b, mistral-small-4-119b-2603]
     source: https://docs.mistral.ai/models/model-cards/mistral-small-4-0-26-03
     checked: 2026-10-22
@@ -93,6 +97,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Mistral-Small-3.2-24B-Instruct-2506
+    release_precision: bf16
     aliases: [mistral-small-3.2-24b-instruct-2506]
     lmarena: Mistral Small 3.2 (2506)
     source: https://docs.mistral.ai/models/model-cards/mistral-small-3-2-25-06
@@ -102,6 +107,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Ministral-3-14B-Instruct-2512
+    release_precision: fp8
     aliases: [ministral-14b-latest, ministral-3-14b-2512, ministral-3-14b-25-12, ministral-3-14b-instruct-2512]
     source: https://docs.mistral.ai/models/model-cards/ministral-3-14b-25-12
     checked: 2026-10-22
@@ -110,6 +116,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Ministral-3-8B-Instruct-2512
+    release_precision: fp8
     aliases: [ministral-8b-latest, ministral-3-8b-2512, ministral-3-8b-25-12, ministral-3-8b-instruct-2512]
     source: https://docs.mistral.ai/models/model-cards/ministral-3-8b-25-12
     checked: 2026-10-22
@@ -118,6 +125,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Ministral-3-3B-Instruct-2512
+    release_precision: fp8
     aliases: [ministral-3b-latest, ministral-3-3b-2512, ministral-3-3b-25-12, ministral-3-3b-instruct-2512]
     source: https://docs.mistral.ai/models/model-cards/ministral-3-3b-25-12
     checked: 2026-10-22
@@ -126,6 +134,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Mistral-Nemo-Instruct-2407
+    release_precision: bf16
     aliases: [open-mistral-nemo, mistral-nemo]
     epoch: Mistral NeMo
     source: https://docs.mistral.ai/models/model-cards/mistral-nemo-12b-24-07
@@ -161,6 +170,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Magistral-Small-2509
+    release_precision: bf16
     aliases: [magistral-small-latest]
     source: https://docs.mistral.ai/models/model-cards/magistral-small-1-2-25-09
     checked: 2026-10-22
@@ -178,6 +188,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Mamba-Codestral-7B-v0.1
+    release_precision: bf16
     aliases: [codestral-mamba-latest, codestral-mamba-2407]
     source: https://docs.mistral.ai/models/model-cards/codestral-mamba-7b-0-1
     checked: 2026-10-22
@@ -186,6 +197,7 @@ models:
     license: Modified MIT
     open_weights: true
     hf: mistralai/Devstral-2-123B-Instruct-2512
+    release_precision: fp8
     aliases: [devstral-latest, devstral-medium-latest, devstral-2-25-12, devstral-2-123b-instruct-2512]
     source: https://docs.mistral.ai/models/model-cards/devstral-2-25-12
     checked: 2026-10-22
@@ -201,6 +213,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Devstral-Small-2-24B-Instruct-2512
+    release_precision: fp8
     aliases: [devstral-small-latest, devstral-small-2512, devstral-small-2-24b-instruct-2512]
     source: https://docs.mistral.ai/models/model-cards/devstral-small-2-25-12
     checked: 2026-10-22
@@ -209,6 +222,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Devstral-Small-2507
+    release_precision: bf16
     source: https://docs.mistral.ai/models/model-cards/devstral-small-1-1-25-07
     checked: 2026-10-22
   devstral-small-2505:
@@ -216,6 +230,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Devstral-Small-2505
+    release_precision: bf16
     source: https://docs.mistral.ai/models/model-cards/devstral-small-1-0-25-05
     checked: 2026-10-22
   labs-leanstral-1-5:
@@ -277,6 +292,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Voxtral-Small-24B-2507
+    release_precision: bf16
     aliases: [voxtral-small-latest, voxtral-small-25-07, voxtral-small-24b-2507]
     source: https://docs.mistral.ai/models/model-cards/voxtral-small-25-07
     checked: 2026-10-22
@@ -306,6 +322,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: mistralai/Voxtral-Mini-4B-Realtime-2602
+    release_precision: bf16
     aliases: [voxtral-mini-realtime-2602, voxtral-mini-realtime-latest, voxtral-mini-realtime-26-02]
     source: https://docs.mistral.ai/models/model-cards/voxtral-mini-transcribe-realtime-26-02
     checked: 2026-10-22

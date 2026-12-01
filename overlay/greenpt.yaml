@@ -7,6 +7,7 @@
 #   input: 0.25            # optional: input, cached_input, output
 #   mode: chat             # optional: chat | embedding | rerank | ocr | audio_transcription | audio_speech | image_generation
 #   max_input_tokens: ...  # optional, also max_output_tokens and deprecation_date (YYYY-MM-DD)
+#   quantization: fp8      # optional: the precision served, fp32 | bf16 | fp16 | fp8 | int8 | nvfp4 | mxfp4 | int4
 #   source: https://...
 #   checked: 2026-10-22
 

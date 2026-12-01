@@ -15,6 +15,7 @@ models:
     license: MIT
     open_weights: true
     hf: deepseek-ai/DeepSeek-V4-Flash-0731
+    release_precision: fp8
     epoch: DeepSeek V4 Flash 0731
     source: https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731
     checked: 2026-10-22
@@ -23,6 +24,7 @@ models:
     license: MIT
     open_weights: true
     hf: deepseek-ai/DeepSeek-V4.1-Flash
+    release_precision: fp8
     epoch: DeepSeek V4.1 Flash
     lmarena: DeepSeek-V4.1-Flash-20260910 (Max)
     source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash
@@ -32,6 +34,7 @@ models:
     license: MIT
     open_weights: true
     hf: deepseek-ai/DeepSeek-V4.1-Flash-1017
+    release_precision: fp8
     source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
     checked: 2026-10-22
   deepseek-ocr-2:
@@ -39,5 +42,6 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: deepseek-ai/DeepSeek-OCR-2
+    release_precision: bf16
     source: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2
     checked: 2026-10-22

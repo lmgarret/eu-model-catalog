@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { Mode, ModelRecord } from "../../model.js";
+import { type Mode, type ModelRecord, parseQuantization } from "../../model.js";
 import { type ProviderApi, checkCurrency, positiveInt, priceOf } from "./types.js";
 
 const responseSchema = z.object({
@@ -13,6 +13,7 @@ const responseSchema = z.object({
       input_cost_per_second: z.number().nullish(),
       max_input_tokens: z.number().nullish(),
       max_output_tokens: z.number().nullish(),
+      quantization: z.string().nullish(),
     }),
   ),
 });
@@ -52,6 +53,7 @@ export const regolo: ProviderApi = {
         },
         mode: m.mode ? MODE_BY_MODE[m.mode] : undefined,
         input_only: m.mode === "decision",
+        info: { quantization: parseQuantization(m.quantization) },
         source_url: regolo.url,
         fetched_at: fetchedAt,
       };

@@ -1,6 +1,7 @@
 import { BENCHMARKS, BENCHMARK_INFO, SOURCES } from "./benchmarks.js";
 import { date, fromUsd, money, tokens } from "./format.js";
 import { type ModelGroup, type Offer, groupStats } from "./models.js";
+import { quantLabel } from "./quantization.js";
 import type { Score } from "./scores.js";
 import type { Benchmark, Catalog, Currency } from "./types.js";
 
@@ -181,6 +182,17 @@ export function specRows(groups: readonly (ModelGroup | undefined)[], ctx: SpecC
     add("Hosting", label, (g) => scoreOf(g, kind)?.toString(), { value: (g) => scoreOf(g, kind), better: "higher" });
   }
 
+  add("Hosting", "Served precision", (g) => {
+    const name = (o: Offer) => ctx.catalog.providers[o.provider]?.facts?.name ?? o.provider;
+    const known = g.offers.filter((o) => o.quantization);
+    const unknown = new Set(g.offers.filter((o) => !o.quantization).map((o) => o.provider)).size;
+    if (!known.length) return "Not published";
+    return {
+      text: known.map((o) => `${quantLabel(o.quantization!)} ${name(o)}${o.belowRelease ? " ⚠" : ""}`).join(", "),
+      ...(unknown && { sub: `${unknown} ${unknown > 1 ? "hosts don't" : "host doesn't"} publish it` }),
+    };
+  });
+
   const maxOutput = (g: ModelGroup) => maxOf(g.offers.map((o) => o.maxOutput));
   add("Model", "Context", (g) => tokens(groupStats(g).context), { value: (g) => groupStats(g).context, better: "higher" });
   add("Model", "Max output", (g) => tokens(maxOutput(g)), { value: maxOutput, better: "higher" });
@@ -188,6 +200,7 @@ export function specRows(groups: readonly (ModelGroup | undefined)[], ctx: SpecC
   add("Model", "Knowledge cutoff", (g) => g.knowledge && date(g.knowledge));
   add("Model", "Weights", (g) => (g.openWeights === undefined ? undefined : g.openWeights ? "Open" : "Closed"));
   add("Model", "License", (g) => g.license);
+  add("Model", "Release precision", (g) => g.releasePrecision && quantLabel(g.releasePrecision));
   const FEATURES = [
     ["tools", "Tool calling"],
     ["structured", "Structured output"],

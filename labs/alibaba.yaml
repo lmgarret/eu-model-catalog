@@ -17,6 +17,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3-235B-A22B-Instruct-2507
+    release_precision: bf16
     epoch: Qwen3-235B-A22B-Instruct (Jul 2025)
     lmarena: Qwen3-235B-A22B-Instruct (2507)
     source: https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507
@@ -26,6 +27,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3-Coder-30B-A3B-Instruct
+    release_precision: bf16
     source: https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct
     checked: 2026-10-22
   qwen3-coder-next:
@@ -33,6 +35,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3-Coder-Next
+    release_precision: bf16
     source: https://huggingface.co/Qwen/Qwen3-Coder-Next
     checked: 2026-10-22
   qwen3.5-9b:
@@ -40,6 +43,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3.5-9B
+    release_precision: bf16
     epoch: Qwen3.5-9B
     source: https://huggingface.co/Qwen/Qwen3.5-9B
     checked: 2026-10-22
@@ -48,6 +52,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3.5-122B-A10B
+    release_precision: bf16
     lmarena: Qwen3.5-122B-A10B
     source: https://huggingface.co/Qwen/Qwen3.5-122B-A10B
     checked: 2026-10-22
@@ -56,6 +61,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3.5-397B-A17B
+    release_precision: bf16
     epoch: Qwen3.5 397B-A17B
     lmarena: Qwen3.5-397B-A17B
     source: https://huggingface.co/Qwen/Qwen3.5-397B-A17B
@@ -65,6 +71,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3.6-35B-A3B
+    release_precision: bf16
     epoch: Qwen 3.6 35B-A3B
     source: https://huggingface.co/Qwen/Qwen3.6-35B-A3B
     checked: 2026-10-22
@@ -73,6 +80,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3.8-27B
+    release_precision: bf16
     epoch: Qwen 3.8 27B
     lmarena: Qwen3.8-27B
     source: https://huggingface.co/Qwen/Qwen3.8-27B
@@ -82,6 +90,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3-Embedding-4B
+    release_precision: bf16
     source: https://huggingface.co/Qwen/Qwen3-Embedding-4B
     checked: 2026-10-22
   qwen3-embedding-8b:
@@ -89,6 +98,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3-Embedding-8B
+    release_precision: bf16
     source: https://huggingface.co/Qwen/Qwen3-Embedding-8B
     checked: 2026-10-22
   qwen3-reranker-0.6b:
@@ -96,6 +106,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3-Reranker-0.6B
+    release_precision: bf16
     source: https://huggingface.co/Qwen/Qwen3-Reranker-0.6B
     checked: 2026-10-22
   qwen3-reranker-4b:
@@ -103,6 +114,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Qwen/Qwen3-Reranker-4B
+    release_precision: bf16
     source: https://huggingface.co/Qwen/Qwen3-Reranker-4B
     checked: 2026-10-22
   qwen-image-2512:

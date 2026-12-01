@@ -9,6 +9,7 @@ models:
     license: CC-BY-NC-4.0
     open_weights: true
     hf: Hcompany/Holo2-30B-A3B
+    release_precision: bf16
     source: https://huggingface.co/Hcompany/Holo2-30B-A3B
     checked: 2026-10-22
     note: Smaller Holo2 sizes (4B, 8B) are Apache-2.0; the 30B-A3B is non-commercial.

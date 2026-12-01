@@ -15,6 +15,7 @@ models:
     license: MIT
     open_weights: true
     hf: zai-org/GLM-5.1
+    release_precision: bf16
     epoch: GLM-5.1
     lmarena: GLM-5.1
     source: https://huggingface.co/zai-org/GLM-5.1
@@ -24,6 +25,7 @@ models:
     license: MIT
     open_weights: true
     hf: zai-org/GLM-5.2
+    release_precision: bf16
     epoch: GLM-5.2
     lmarena: GLM-5.2 (Max)
     source: https://huggingface.co/zai-org/GLM-5.2
@@ -33,6 +35,7 @@ models:
     license: GLM-5.3 License
     open_weights: true
     hf: zai-org/GLM-5.3
+    release_precision: fp8
     epoch: GLM-5.3
     lmarena: GLM-5.3 (Max)
     source: https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE
@@ -45,6 +48,7 @@ models:
     license: MIT
     open_weights: true
     hf: zai-org/GLM-5.3-Flash
+    release_precision: fp8
     epoch: GLM-5.3-Flash
     lmarena: GLM-5.3-Flash
     source: https://huggingface.co/zai-org/GLM-5.3-Flash

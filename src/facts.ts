@@ -2,7 +2,7 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { parse } from "yaml";
 import { z } from "zod";
-import { CURRENCIES, HardError, isoDate } from "./model.js";
+import { CURRENCIES, HardError, QUANTIZATIONS, isoDate } from "./model.js";
 
 /** A fact as someone claims it, usually the provider itself. Every claim has a source and a check date. */
 export const claim = <T extends z.ZodType>(value: T) =>
@@ -140,6 +140,8 @@ export const labModelSchema = z
     /** Other ids the lab serves it under, e.g. `mistral-small-latest`. */
     aliases: z.array(z.string()).default([]),
     release_date: z.string().optional(),
+    /** The precision the lab releases the weights in, per the Hugging Face config.json. */
+    release_precision: z.enum(QUANTIZATIONS).optional(),
     knowledge_cutoff: z.string().optional(),
     /** The model's exact name in Epoch AI's Capabilities Index (`Model` column), for its benchmark scores. */
     epoch: z.string().optional(),
