@@ -9,12 +9,14 @@
   import * as Table from "$lib/components/ui/table/index.js";
   import { MODE_LABEL, date, flag, fromUsd, money, tokens } from "$lib/format.js";
   import { groupStats } from "$lib/models.js";
+  import { QUANT_INFO, quantLabel } from "$lib/quantization.js";
   import { app, href } from "$lib/state.svelte.js";
   import BenchmarkCards from "../components/BenchmarkCards.svelte";
   import CopyButton from "../components/CopyButton.svelte";
   import Logo from "../components/Logo.svelte";
   import ModelPicker from "../components/ModelPicker.svelte";
   import OfferSources from "../components/OfferSources.svelte";
+  import QuantBadge from "../components/QuantBadge.svelte";
   import ScoreBadge from "../components/ScoreBadge.svelte";
 
   /** The model group's key: its canonical id, or the offer id for unattributed models. */
@@ -73,6 +75,9 @@
         {g.openWeights ? "Open weights" : "Closed weights"}
       </span>
     {/if}
+    {#if g.releasePrecision}
+      <span class="bg-muted rounded-full px-2.5 py-1" title="The lab's release. {QUANT_INFO[g.releasePrecision]}">Released in {quantLabel(g.releasePrecision)}</span>
+    {/if}
     {#if g.license}
       <a href={g.licenseUrl} target="_blank" rel="noreferrer" class="bg-muted hover:text-foreground rounded-full px-2.5 py-1">{g.license}</a>
     {/if}
@@ -83,7 +88,13 @@
 
   {#if g.mode === "chat"}
     <section class="mt-8"><BenchmarkCards group={g} /></section>
-    <p class="text-muted-foreground mt-2 text-xs">Scores are for the lab's model; hosts may serve quantized weights.</p>
+    <p class="text-muted-foreground mt-2 text-xs">
+      {#if g.offers.some((o) => o.belowRelease)}
+        Scores are for the lab's {quantLabel(g.releasePrecision!)} release; hosts marked in amber serve fewer bits.
+      {:else}
+        Scores are for the lab's model; hosts may serve quantized weights.
+      {/if}
+    </p>
   {/if}
 
   <section class="mt-10">
@@ -112,6 +123,7 @@
                       {:else if o.deprecation}<Badge variant="outline" class="text-warn" title="Deprecation date">until {date(o.deprecation)}</Badge>{/if}
                       {#if !o.billable}<Badge variant="outline" title="No source prices it, so it's not in pricing.json">unpriced</Badge>{/if}
                       {#if o.staleSince}<Badge variant="outline" class="text-warn" title="Prices reused from an earlier build">stale prices</Badge>{/if}
+                      <QuantBadge offer={o} release={g.releasePrecision} />
                     </div>
                     <div class="text-muted-foreground flex items-center gap-0.5 font-mono text-xs">
                       {o.bifrostId}

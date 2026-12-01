@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { fieldsSchema, scoresSchema } from "./benchmarks.js";
 import { labModelSchema, labSchema, providerFactsSchema } from "./facts.js";
-import { CURRENCIES, MODES, SOURCES, UNITS, isoDate, type ModelInfo, modelRecordSchema } from "./model.js";
+import { CURRENCIES, MODES, QUANTIZATIONS, SOURCES, UNITS, isoDate, type ModelInfo, modelRecordSchema } from "./model.js";
 import { BIFROST_PRICE_FIELDS } from "./money.js";
 import { WARNING_CODES } from "./warnings.js";
 
@@ -59,6 +59,7 @@ export const catalogInfoSchema = z.object({
   structured_output: bool,
   input_modalities: list,
   output_modalities: list,
+  quantization: infoField(z.enum(QUANTIZATIONS)).optional(),
 } satisfies Record<keyof ModelInfo, z.ZodType>);
 export type CatalogInfo = z.infer<typeof catalogInfoSchema>;
 

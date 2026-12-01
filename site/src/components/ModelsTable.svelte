@@ -15,11 +15,13 @@
   import { MODE_LABEL, breakable, date, fromUsd, money, tokens } from "$lib/format.js";
   import { type ModelGroup, compareBy, groupStats } from "$lib/models.js";
   import { picks } from "$lib/picks.svelte.js";
+  import { quantLabel } from "$lib/quantization.js";
   import { app, href, peek } from "$lib/state.svelte.js";
   import type { Benchmark } from "$lib/types.js";
   import BenchmarkCell from "./BenchmarkCell.svelte";
   import CopyButton from "./CopyButton.svelte";
   import Logo from "./Logo.svelte";
+  import QuantBadge from "./QuantBadge.svelte";
   import ScoreBadge from "./ScoreBadge.svelte";
 
   /** `showLab` is off on a lab's own page, where every row has the same lab. */
@@ -140,6 +142,7 @@
     {#each sorted as g (g.key)}
       {@const lab = g.lab ? catalog.labs[g.lab] : undefined}
       {@const stats = groupStats(g)}
+      {@const cheapest = g.offers.find((o) => (o.input ?? o.other?.usd) === stats.input)}
       {@const isOpen = open.has(g.key)}
       {@const allDeprecated = g.offers.every((o) => o.deprecated)}
       <Table.Row class="cursor-pointer {allDeprecated ? 'opacity-55' : ''}" data-state={isOpen ? "selected" : undefined} onclick={() => toggle(g.key)}>
@@ -192,7 +195,10 @@
         </Table.Cell>
         <Table.Cell class="px-3 text-right font-mono text-[13px] tabular-nums">
           {#if stats.input !== undefined}
-            {#if g.offers.length > 1}<span class="text-muted-foreground/70 mr-1 font-sans text-xs">from</span>{/if}{price(stats.input)}{#if g.offers.every((o) => o.input === undefined && o.other)}<span class="text-muted-foreground font-sans text-xs"> / {g.offers.find((o) => o.other)?.other?.per}</span>{/if}
+            {#if cheapest?.belowRelease}<span
+                class="bg-warn mr-1.5 inline-block size-1.5 rounded-full align-middle"
+                title="The cheapest host serves it at {quantLabel(cheapest.quantization!)}, below its {quantLabel(g.releasePrecision!)} release"
+              ></span>{/if}{#if g.offers.length > 1}<span class="text-muted-foreground/70 mr-1 font-sans text-xs">from</span>{/if}{price(stats.input)}{#if g.offers.every((o) => o.input === undefined && o.other)}<span class="text-muted-foreground font-sans text-xs"> / {g.offers.find((o) => o.other)?.other?.per}</span>{/if}
           {:else}<span class="text-muted-foreground">–</span>{/if}
         </Table.Cell>
         <Table.Cell class="px-3 text-right font-mono text-[13px] tabular-nums">
@@ -234,6 +240,7 @@
                     {:else if o.deprecation}<Badge variant="outline" class="text-warn" title="Deprecation date">until {date(o.deprecation)}</Badge>{/if}
                     {#if !o.billable}<Badge variant="outline" title="No source prices it, so it's not in pricing.json">unpriced</Badge>{/if}
                     {#if o.staleSince}<Badge variant="outline" class="text-warn" title="Prices reused from an earlier build">stale prices</Badge>{/if}
+                    <QuantBadge offer={o} release={g.releasePrecision} />
                   </div>
                   <div class="text-muted-foreground flex items-center gap-0.5 font-mono text-xs">
                     <!-- Long ids wrap at / and -, so expanding a row never widens the table. -->

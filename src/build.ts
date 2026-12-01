@@ -24,6 +24,7 @@ import {
   type PriceKey,
   type SourceKind,
   SOURCES,
+  quantizationFromId,
 } from "./model.js";
 import {
   BIFROST_PRICE_FIELDS,
@@ -247,7 +248,8 @@ class ProviderMerge {
     if (r.limits.max_input_tokens) g.maxInput[s] = { value: r.limits.max_input_tokens, ...prov };
     if (r.limits.max_output_tokens) g.maxOutput[s] = { value: r.limits.max_output_tokens, ...prov };
     if (r.deprecation_date) g.deprecation[s] = { value: r.deprecation_date, ...prov };
-    for (const [key, value] of Object.entries(r.info ?? {})) {
+    const quantization = r.info?.quantization ?? quantizationFromId(r.model);
+    for (const [key, value] of Object.entries({ ...r.info, quantization })) {
       if (value !== undefined) (g.info[key as keyof ModelInfo] ??= {})[s] = { value, ...prov, url: r.source_url };
     }
 

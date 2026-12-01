@@ -12,6 +12,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: Aleph-Alpha/Kolibri-1
+    release_precision: fp8
     release_date: 2026-10-03
     source: https://huggingface.co/Aleph-Alpha/Kolibri-1
     checked: 2026-12-01

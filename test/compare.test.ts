@@ -135,7 +135,9 @@ describe("spec rows", () => {
       ...BENCHMARKS.map((b) => BENCHMARK_INFO[b].label),
       "Input /1M", "Output /1M", "Cheapest host",
       "Hosts", "Privacy", "Eco",
+      "Served precision",
       "Context", "Max output", "Released", "Knowledge cutoff", "Weights", "License",
+      "Release precision",
       "Tool calling", "Structured output", "Image input", "Audio input", "Reasoning",
     ]);
     expect(row(rows, "Context").cells.map((c) => c.best)).toEqual([true, false]);
