@@ -2,7 +2,7 @@
   import ArrowLeftIcon from "@lucide/svelte/icons/arrow-left";
   import { claimStats, factSections } from "$lib/facts.js";
   import { countryName, flag } from "$lib/format.js";
-  import { scoreTone } from "$lib/scores.js";
+  import { isLimited, scoreTitle, scoreTone } from "$lib/scores.js";
   import { app, href } from "$lib/state.svelte.js";
   import FactsGrid from "../components/FactsGrid.svelte";
   import KeyFacts from "../components/KeyFacts.svelte";
@@ -47,9 +47,9 @@
     </div>
     <div class="ml-auto flex gap-7">
       {#each [["Privacy", scores?.privacy], ["Eco", scores?.eco]] as const as [label, s] (label)}
-        <button class="text-right" onclick={onTune} title={s ? `${Math.round(s.coverage * 100)}% of the weight known` : "No facts"}>
-          <span class="block text-4xl leading-none font-semibold tracking-tighter tabular-nums {scoreTone(s?.value)}">{s?.value ?? "–"}</span>
-          <span class="text-muted-foreground text-xs">{label}</span>
+        <button class="text-right" onclick={onTune} title={scoreTitle(label, s)}>
+          <span class="block text-4xl leading-none font-semibold tracking-tighter tabular-nums {scoreTone(s)}">{s?.value ?? "–"}</span>
+          <span class="text-muted-foreground text-xs">{label}{#if isLimited(s)} · limited data{/if}</span>
         </button>
       {/each}
     </div>

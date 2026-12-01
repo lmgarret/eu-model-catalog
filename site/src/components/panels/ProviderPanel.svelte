@@ -1,6 +1,6 @@
 <script lang="ts">
   import { countryName, flag } from "$lib/format.js";
-  import { scoreTone } from "$lib/scores.js";
+  import { isLimited, scoreTitle, scoreTone } from "$lib/scores.js";
   import { app } from "$lib/state.svelte.js";
   import KeyFacts from "../KeyFacts.svelte";
   import Logo from "../Logo.svelte";
@@ -31,9 +31,9 @@
     </div>
     <div class="ml-auto flex gap-5">
       {#each [["Privacy", scores?.privacy], ["Eco", scores?.eco]] as const as [label, s] (label)}
-        <div class="text-right">
-          <span class="block text-3xl leading-none font-semibold tracking-tighter tabular-nums {scoreTone(s?.value)}">{s?.value ?? "–"}</span>
-          <span class="text-muted-foreground text-xs">{label}</span>
+        <div class="text-right" title={scoreTitle(label, s)}>
+          <span class="block text-3xl leading-none font-semibold tracking-tighter tabular-nums {scoreTone(s)}">{s?.value ?? "–"}</span>
+          <span class="text-muted-foreground text-xs">{label}{#if isLimited(s)} · limited data{/if}</span>
         </div>
       {/each}
     </div>

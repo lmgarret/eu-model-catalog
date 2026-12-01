@@ -19,15 +19,15 @@ privacy:
     best: { value: default, via: request_zdr }
   training:
     value: opt_out
-    note: "API inputs/outputs train Mistral's models by default, free and pay-as-you-go alike, until you switch off 'Anonymous improvement data'. The DPA (§2.3) lets Mistral train 'unless Customer is or has opted-out', and the privacy policy says training uses your inputs and outputs 'subject to your opt-out'. Commercial Terms §4.2 does not contradict this: its 'no training' rule excludes products 'set to opt-in by default' that you have not opted out of, and the API is one of those. Feedback and Labs/Preview models are always used for training, whatever you opted out of."
+    note: "API inputs/outputs may train Mistral's models until you opt out in the admin panel; Mistral doesn't state the toggle's default for pay-as-you-go. The DPA (§2.3) lets Mistral train 'unless Customer is or has opted-out', and the privacy policy says training uses your inputs and outputs 'subject to your opt-out'. Commercial Terms §4.2 does not contradict this: its 'no training' rule excludes products 'set to opt-in by default' that you have not opted out of, and the API is one of those. Feedback and Labs/Preview models are always used for training, whatever you opted out of."
     source: https://legal.mistral.ai/terms/data-processing-addendum
-    checked: 2026-10-22
+    checked: 2026-12-01
     best: { value: never, via: avoid_labs_models }
   dpa:
     value: { available: true, subprocessors_url: "https://trust.mistral.ai/subprocessors" }
-    note: Online DPA incorporated by reference; Mistral says it cannot sign the DPA offline. SCCs for transfers outside the EEA.
+    note: Online DPA incorporated by reference. SCCs (Module 4) apply when the customer is in a restricted country.
     source: https://legal.mistral.ai/terms/data-processing-addendum
-    checked: 2026-10-22
+    checked: 2026-12-01
 
 jurisdiction:
   regions:
@@ -61,16 +61,25 @@ jurisdiction:
     checked: 2026-10-22
   certifications:
     value: [ISO27001, ISO27701, SOC2]
-    note: ISO/IEC 27001:2022, ISO/IEC 27701:2019 and SOC 2 Type II; reports on request. A HIPAA BAA is offered for qualifying services.
+    note: ISO/IEC 27001:2022, ISO/IEC 27701:2019 and SOC 2 Type II; reports on request. A HIPAA compliance document is on the trust center.
     source: https://trust.mistral.ai
-    checked: 2026-10-22
+    checked: 2026-12-01
+  hosting:
+    value:
+      - { name: Mistral Compute, country: FR, us_cloud_act: false }
+      - { name: Microsoft Azure, country: US, us_cloud_act: true }
+      - { name: Google Cloud, country: US, us_cloud_act: true }
+      - { name: CoreWeave, country: US, us_cloud_act: true }
+    note: Hosting sub-processors, by company. Azure (SE, NO), Google Cloud (NL, BE, US) and CoreWeave (EEA) are US companies, so the US CLOUD Act can reach them even in their EU data centers. The EU endpoint narrows locations but still uses them.
+    source: https://trust.mistral.ai/subprocessors
+    checked: 2026-12-01
 
 sustainability:
   co2:
     value: { grams: 1.14, per: request }
-    note: From Mistral's LCA (with Carbone 4 and ADEME) for Mistral Large 2. It covers the marginal inference impact of one 400-token Le Chat response, excluding user devices. That is about 2,850 g per 1M output tokens if scaled linearly.
+    note: From Mistral's LCA (with Carbone 4 and ADEME); the page names Mistral Large 2 for training only. It covers the marginal inference impact of one 400-token Le Chat response, excluding user devices. That is about 2,850 g per 1M output tokens if scaled linearly.
     source: https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai
-    checked: 2026-10-22
+    checked: 2026-12-01
 
 operations:
   status_page: https://status.mistral.ai
@@ -99,14 +108,14 @@ privacy_setup:
     how: Send requests to https://api.eu.mistral.ai instead of the global api.mistral.ai, which makes no location commitment (SDK 2.70+ takes server="eu"). It serves only EU-hosted models, supports function calling as its only tool, and has no Agents, Batch or Files API.
     access: self_serve
     cost: +10% (1.1x list price on input, output and cache tokens)
-    source: https://docs.mistral.ai/studio/regional-inference
-    checked: 2026-10-22
+    source: https://docs.mistral.ai/inference/regional-inference
+    checked: 2026-12-01
   - id: opt_out_of_training
     title: Turn off training on your API data
-    how: In the admin panel (https://admin.mistral.ai), open Privacy and disable the "Anonymous improvement data" toggle. It is on by default, and it is separate from the Vibe toggle.
+    how: In the admin panel (https://admin.mistral.ai), open Privacy and disable "Data usage for improving our services". It is separate from the Vibe toggle.
     access: self_serve
     source: https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training
-    checked: 2026-10-22
+    checked: 2026-12-01
   - id: avoid_labs_models
     title: Avoid Labs and Preview models, and don't send feedback
     how: "Don't call Labs or Preview models (model ids starting with labs-): Mistral trains on their data, and neither the training opt-out from the previous step nor ZDR applies to them. Feedback is always used for training too."

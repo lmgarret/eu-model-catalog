@@ -30,10 +30,10 @@ jurisdiction:
   regions:
     value:
       - { country: IT, city: Frosinone }
-      - { country: IT }
-    note: Province of Frosinone (Lazio) and Lombardy; the Lombardy city is not named on the page.
+      - { country: IT, city: Milan }
+    note: Province of Frosinone (Lazio) and Lombardy; the Lombardy site is Seeweb's Milan data center (seeweb.it/en/data-center/our-data-centers).
     source: https://regolo.ai/team-infrastructure/
-    checked: 2026-10-22
+    checked: 2026-12-01
   legal_entity:
     value: { name: Seeweb S.r.l., country: IT }
     note: Registered office in Frosinone; Italian law, Court of Frosinone.
@@ -49,13 +49,24 @@ jurisdiction:
     note: Logos shown on the site, not further detailed; also a CISPE membership and a ZDR certificate.
     source: https://regolo.ai/team-infrastructure/
     checked: 2026-10-22
+  hosting:
+    value:
+      - { name: Seeweb S.r.l., country: IT, us_cloud_act: false }
+    note: Regolo runs on Seeweb's own data centers in Frosinone and Milan.
+    source: https://regolo.ai/team-infrastructure/
+    checked: 2026-12-01
 
 sustainability:
   renewable_energy:
-    value: { share: 100, backing: unknown }
-    note: '"Wind, solar, and other renewable sources"; no detail on PPAs or certificates.'
-    source: https://regolo.ai/sustainable-ai/
-    checked: 2026-10-22
+    value: { share: 100, backing: certificates }
+    note: 'Regolo says "wind, solar, and other renewable sources". Seeweb commits to "solo energia certificata rinnovabile" (only certified renewable energy) for its data centers (DNSH statement, 25 Oct 2024). No PPA or own generation stated.'
+    source: https://www.seeweb.it/files/Compliance_Green_DNSH_2024.pdf
+    checked: 2026-12-01
+  pue:
+    value: 1.3
+    note: Seeweb's "average seasonal PUE of approximately 1.3" for its Frosinone and Milan data centers. Seeweb's CSR page gives 1.2 for its newer facilities only.
+    source: https://seeweb.it/en/data-center/our-data-centers
+    checked: 2026-12-01
 
 operations:
   sla:
