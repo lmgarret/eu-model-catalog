@@ -45,6 +45,6 @@ describe("overlay", () => {
     const providers = await loadProviders(path.join(ROOT, "providers.yaml"));
     expect(providers.regolo?.models_dev_id).toBe("regolo-ai");
     const overlay = await loadOverlay(path.join(ROOT, "overlay"), Object.keys(providers));
-    expect(Object.keys(overlay).sort()).toEqual(["greenpt", "infomaniak", "mistral", "regolo"]);
+    expect(Object.keys(overlay).sort()).toEqual(["greenpt", "hetzner", "infomaniak", "mistral", "regolo"]);
   });
 });

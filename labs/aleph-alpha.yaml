@@ -1,0 +1,18 @@
+name: Aleph Alpha
+country: DE
+website: https://aleph-alpha.com
+eu_ai_act:
+  value: signatory
+  source: https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+  checked: 2026-12-01
+
+models:
+  kolibri-1:
+    name: Kolibri 1
+    license: Apache-2.0
+    open_weights: true
+    hf: Aleph-Alpha/Kolibri-1
+    release_date: 2026-10-03
+    source: https://huggingface.co/Aleph-Alpha/Kolibri-1
+    checked: 2026-12-01
+    note: German and English mixture-of-experts model, 78B total and 3.46B active parameters.

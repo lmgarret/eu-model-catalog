@@ -33,3 +33,8 @@ mistral:
   bifrost_provider: mistral
   models_dev_id: mistral
   lab: mistral
+
+hetzner:
+  bifrost_provider: Hetzner
+  models_dev_id: hetzner
+  currency: EUR

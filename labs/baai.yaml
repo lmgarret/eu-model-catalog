@@ -3,6 +3,13 @@ country: CN
 website: https://www.baai.ac.cn
 
 models:
+  bge-m3:
+    name: BGE M3
+    license: MIT
+    open_weights: true
+    hf: BAAI/bge-m3
+    source: https://huggingface.co/BAAI/bge-m3
+    checked: 2026-12-01
   bge-multilingual-gemma2:
     name: BGE Multilingual Gemma2
     license: Gemma Terms of Use
