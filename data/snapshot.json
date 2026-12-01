@@ -1,0 +1,6131 @@
+{
+  "schema_version": 1,
+  "exchange_rates": {
+    "date": "2026-11-30",
+    "base": "EUR",
+    "rates": {
+      "USD": "1.0894",
+      "CHF": "0.9153"
+    },
+    "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+  },
+  "sources": [
+    {
+      "id": "models.dev",
+      "kind": "models.dev",
+      "status": "ok",
+      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "records": [
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4-flash-0731",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1596",
+            "cached_input": "0.0456",
+            "output": "0.399"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 384000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "DeepSeek V4 Flash 0731",
+            "family": "deepseek-flash",
+            "canonical_id": "deepseek/deepseek-v4-flash-0731",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-05",
+            "release_date": "2026-07-31",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4.1-flash",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.255552",
+            "cached_input": "0.0127776",
+            "output": "1.27776"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 384000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "DeepSeek V4.1 Flash",
+            "family": "deepseek-flash",
+            "canonical_id": "deepseek/deepseek-v4.1-flash",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-05",
+            "release_date": "2026-09-10",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4.1-flash-1017",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.402192",
+            "cached_input": "0.044688",
+            "output": "1.61994"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 384000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "DeepSeek V4.1 Flash 1017",
+            "family": "deepseek-flash",
+            "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-05",
+            "release_date": "2026-10-17",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": false,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "devstral-2-123b-instruct-2512",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.57",
+            "output": "2.736"
+          },
+          "limits": {
+            "max_input_tokens": 200000,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Devstral 2",
+            "family": "devstral",
+            "canonical_id": "mistral/devstral-2512",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-12",
+            "release_date": "2025-12-09",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "gemma-3-27b-it",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.342",
+            "output": "0.684"
+          },
+          "limits": {
+            "max_input_tokens": 40000,
+            "max_output_tokens": 8192
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Gemma 3 27B",
+            "family": "gemma",
+            "canonical_id": "google/gemma-3-27b-it",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-08",
+            "release_date": "2025-03-12",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "gemma4",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.57",
+            "output": "1.71"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 32768
+          },
+          "mode": "chat",
+          "info": {
+            "name": "gemma4",
+            "family": "gemma",
+            "canonical_id": "google/gemma-4-26b-a4b-it",
+            "open_weights": true,
+            "release_date": "2026-04-02",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.1",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.756",
+            "output": "5.518"
+          },
+          "limits": {
+            "max_input_tokens": 200000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.1",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.1",
+            "open_weights": true,
+            "release_date": "2026-04-07",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-caveman",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Caveman",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-caveman-lite",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Caveman Lite",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-caveman-ultra",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Caveman Ultra",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-honey",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Honey",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-honey-lite",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Honey Lite",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-honey-ultra",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Honey Ultra",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-ponytail",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Ponytail",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-ponytail-lite",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Ponytail Lite",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-ponytail-ultra",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.738325",
+            "cached_input": "0.4486",
+            "output": "5.1589"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2 Ponytail Ultra",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.3",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.27754",
+            "cached_input": "0.319385",
+            "output": "5.11016"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.3",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.3",
+            "open_weights": true,
+            "release_date": "2026-08-14",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.3-flash",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.127754",
+            "cached_input": "0.0255508",
+            "output": "0.511016"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.3-Flash",
+            "family": "glm-flash",
+            "canonical_id": "zhipuai/glm-5.3-flash",
+            "open_weights": true,
+            "release_date": "2026-08-26",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "gpt-oss-120b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.228",
+            "output": "0.798"
+          },
+          "limits": {
+            "max_input_tokens": 131072,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GPT OSS 120B",
+            "family": "gpt-oss",
+            "canonical_id": "openai/gpt-oss-120b",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-06",
+            "release_date": "2025-08-05",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-l",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.285",
+            "output": "0.912"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32768
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Green L",
+            "family": "mistral-small",
+            "canonical_id": "mistral/mistral-small-2506",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-03",
+            "release_date": "2025-06-20",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-l-raw",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.285",
+            "output": "0.912"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32768
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Green L Raw",
+            "family": "mistral-small",
+            "canonical_id": "mistral/mistral-small-2506",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-03",
+            "release_date": "2025-06-20",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-r",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.399",
+            "output": "1.083"
+          },
+          "limits": {
+            "max_input_tokens": 131072,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Green R",
+            "family": "gpt-oss",
+            "canonical_id": "openai/gpt-oss-120b",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-06",
+            "release_date": "2025-08-05",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-r-raw",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.399",
+            "output": "1.083"
+          },
+          "limits": {
+            "max_input_tokens": 131072,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Green R Raw",
+            "family": "gpt-oss",
+            "canonical_id": "openai/gpt-oss-120b",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-06",
+            "release_date": "2025-08-05",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-s",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_output_tokens": 8192
+          },
+          "mode": "audio_transcription",
+          "info": {
+            "name": "Green S",
+            "open_weights": false,
+            "release_date": "2025-01",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-s-pro",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_output_tokens": 8192
+          },
+          "mode": "audio_transcription",
+          "info": {
+            "name": "Green S Pro",
+            "open_weights": false,
+            "release_date": "2025-02",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "holo2-30b-a3b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.399",
+            "output": "0.969"
+          },
+          "limits": {
+            "max_input_tokens": 22016,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Holo2 30B A3B",
+            "open_weights": true,
+            "release_date": "2025-11",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": false,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k2.6",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.7524",
+            "cached_input": "0.2508",
+            "output": "4.275"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Kimi K2.6",
+            "family": "kimi",
+            "canonical_id": "moonshotai/kimi-k2.6",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-01",
+            "release_date": "2026-04-20",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k2.6-fast",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.655",
+            "output": "8.778"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Kimi K2.6 Fast",
+            "family": "kimi",
+            "canonical_id": "moonshotai/kimi-k2.6",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-01",
+            "release_date": "2026-04-20",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k2.7-code",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.863555",
+            "cached_input": "0.222057",
+            "output": "4.317775"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Kimi K2.7 Code",
+            "family": "kimi-code",
+            "canonical_id": "moonshotai/kimi-k2.7-code",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-01",
+            "release_date": "2026-06-12",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k3",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "3.762",
+            "cached_input": "0.9405",
+            "output": "18.81"
+          },
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 1048576
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Kimi K3",
+            "family": "kimi",
+            "canonical_id": "moonshotai/kimi-k3",
+            "open_weights": true,
+            "release_date": "2026-07-16",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "llama-3.3-70b-instruct",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.254",
+            "output": "1.254"
+          },
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Llama-3.3-70B-Instruct",
+            "family": "llama",
+            "canonical_id": "meta/llama-3.3-70b-instruct",
+            "open_weights": true,
+            "knowledge_cutoff": "2023-12",
+            "release_date": "2024-12-06",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "minimax-m2.5",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.49346",
+            "cached_input": "0.123365",
+            "output": "2.4673"
+          },
+          "limits": {
+            "max_input_tokens": 204800,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "MiniMax-M2.5",
+            "family": "minimax-m",
+            "canonical_id": "minimax/MiniMax-M2.5",
+            "open_weights": true,
+            "release_date": "2026-02-12",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "mistral-medium-3.5-128b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "2.052",
+            "output": "10.26"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Medium 3.5",
+            "family": "mistral-medium",
+            "canonical_id": "mistral/mistral-medium-2604",
+            "open_weights": true,
+            "release_date": "2026-04-28",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "mistral-small-3.2-24b-instruct-2506",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.228",
+            "output": "0.456"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32768
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Small 3.2",
+            "family": "mistral-small",
+            "canonical_id": "mistral/mistral-small-2506",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-03",
+            "release_date": "2025-06-20",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "pixtral-12b-2409",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.285",
+            "output": "0.285"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 4096
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Pixtral 12B",
+            "family": "pixtral",
+            "canonical_id": "mistral/pixtral-12b",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-09",
+            "release_date": "2024-09-11",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3-235b-a22b-instruct-2507",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.026",
+            "output": "3.078"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3 235B A22B Instruct 2507",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3-235b-a22b-instruct-2507",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-04",
+            "release_date": "2025-07-21",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3-coder-30b-a3b-instruct",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.285",
+            "output": "1.083"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32768
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3-Coder 30B-A3B Instruct",
+            "family": "qwen-coder",
+            "canonical_id": "alibaba/qwen3-coder-30b-a3b-instruct",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-04",
+            "release_date": "2025-07-31",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3.5-397b-a17b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.798",
+            "output": "4.959"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.5 397B-A17B",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.5-397b-a17b",
+            "open_weights": true,
+            "release_date": "2026-02-15",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3.6-35b-a3b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.342",
+            "output": "2.052"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 32768
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.6 35B-A3B",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.6-35b-a3b",
+            "open_weights": true,
+            "release_date": "2026-04-17",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "voxtral-small-24b-2507",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.228",
+            "output": "0.513"
+          },
+          "limits": {
+            "max_input_tokens": 32768,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Voxtral Small 24B",
+            "family": "voxtral-small",
+            "canonical_id": "mistral/voxtral-small-24b-2507",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-07",
+            "release_date": "2025-07-15",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": false,
+            "input_modalities": [
+              "text",
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "hetzner",
+          "model": "Aleph-Alpha/Kolibri-1",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Kolibri 1",
+            "family": "kolibri",
+            "canonical_id": "aleph-alpha/kolibri-1",
+            "open_weights": true,
+            "knowledge_cutoff": "2026-06-18",
+            "release_date": "2026-10-03",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=hetzner"
+        },
+        {
+          "provider": "hetzner",
+          "model": "Qwen/Qwen3.6-35B-A3B-FP8",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.6 35B A3B FP8",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.6-35b-a3b",
+            "open_weights": true,
+            "release_date": "2026-04-17",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=hetzner"
+        },
+        {
+          "provider": "hetzner",
+          "model": "Qwen3.8-27B",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.8-27B",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.8-27b",
+            "open_weights": true,
+            "release_date": "2026-08-14",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=hetzner"
+        },
+        {
+          "provider": "hetzner",
+          "model": "zai-org/GLM-5.3",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.3",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.3",
+            "open_weights": true,
+            "release_date": "2026-08-14",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=hetzner"
+        },
+        {
+          "provider": "hetzner",
+          "model": "zai-org/GLM-5.3-Flash",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.3-Flash",
+            "family": "glm-flash",
+            "canonical_id": "zhipuai/glm-5.3-flash",
+            "open_weights": true,
+            "release_date": "2026-08-26",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=hetzner"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "bge_multilingual_gemma2",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.08"
+          },
+          "limits": {
+            "max_input_tokens": 8000,
+            "max_output_tokens": 3584
+          },
+          "mode": "embedding",
+          "info": {
+            "name": "BGE Multilingual Gemma2",
+            "family": "text-embedding",
+            "open_weights": true,
+            "release_date": "2024-07-25",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "google/gemma-4-31B-it",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.25",
+            "output": "0.5"
+          },
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 32768
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Gemma 4 31B IT",
+            "family": "gemma",
+            "canonical_id": "google/gemma-4-31b-it",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-01",
+            "release_date": "2026-04-02",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "mini_lm_l12_v2",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 128,
+            "max_output_tokens": 384
+          },
+          "mode": "embedding",
+          "info": {
+            "name": "All-MiniLM-L12-v2",
+            "family": "text-embedding",
+            "canonical_id": "sentence-transformers/all-minilm-l12-v2",
+            "open_weights": true,
+            "release_date": "2021-08-30",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "mistralai/Ministral-3-14B-Instruct-2512",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.37",
+            "output": "0.5"
+          },
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 25600
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Ministral 3 14B Instruct",
+            "family": "ministral",
+            "canonical_id": "mistral/ministral-3-14b-instruct-2512",
+            "open_weights": true,
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "mistralai/Mistral-Small-4-119B-2603",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.25",
+            "output": "0.93"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 256000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Small 4",
+            "family": "mistral-small",
+            "canonical_id": "mistral/mistral-small-2603",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-06",
+            "release_date": "2026-03-16",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "moonshotai/Kimi-K2.6",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.74",
+            "output": "3.72"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 256000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Kimi K2.6",
+            "family": "kimi",
+            "canonical_id": "moonshotai/kimi-k2.6",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-01",
+            "release_date": "2026-04-20",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.06",
+            "output": "0.25"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Nemotron 3 Nano 30B A3B FP8",
+            "family": "nemotron-nano",
+            "canonical_id": "nvidia/nemotron-3-nano-30b-a3b",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-06-25",
+            "release_date": "2025-12-15",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "Qwen/Qwen3.5-122B-A10B-FP8",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.5",
+            "output": "3.97"
+          },
+          "limits": {
+            "max_input_tokens": 200000,
+            "max_output_tokens": 65536
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.5 122B-A10B FP8",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.5-122b-a10b",
+            "open_weights": true,
+            "release_date": "2026-02-23",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "Qwen/Qwen3.5-397B-A17B-FP8",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.99",
+            "output": "4.46"
+          },
+          "limits": {
+            "max_input_tokens": 200000,
+            "max_output_tokens": 65536
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.5 397B-A17B FP8",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.5-397b-a17b",
+            "open_weights": true,
+            "release_date": "2026-02-15",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "swiss-ai/Apertus-v1.5-70B",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.87",
+            "output": "3.1"
+          },
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 8192
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Apertus v1.5 70B",
+            "open_weights": true,
+            "release_date": "2026-07-24",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=infomaniak"
+        },
+        {
+          "provider": "mistral",
+          "model": "codestral-2508",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.3",
+            "cached_input": "0.03",
+            "output": "0.9"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 8192
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Codestral 25.08",
+            "family": "codestral",
+            "canonical_id": "mistral/codestral-2508",
+            "open_weights": false,
+            "release_date": "2025-07-30",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "codestral-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.3",
+            "cached_input": "0.03",
+            "output": "0.9"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 4096
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Codestral (latest)",
+            "family": "codestral",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-10",
+            "release_date": "2024-05-29",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "deepseek-v4-1-flash-1017",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.3",
+            "cached_input": "0.007",
+            "output": "1.2"
+          },
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 128000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "DeepSeek V4.1 Flash 1017",
+            "family": "deepseek-flash",
+            "canonical_id": "deepseek/deepseek-v4.1-flash-1017",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-05",
+            "release_date": "2026-10-17",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "magistral-medium-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.5",
+            "cached_input": "0.15",
+            "output": "7.5"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Magistral Medium (latest)",
+            "family": "magistral-medium",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-06",
+            "release_date": "2025-03-17",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-14b-2512",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2",
+            "cached_input": "0.02",
+            "output": "0.2"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Ministral 3 14B",
+            "family": "ministral",
+            "canonical_id": "mistral/ministral-3-14b-instruct-2512",
+            "open_weights": true,
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-14b-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2",
+            "cached_input": "0.02",
+            "output": "0.2"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Ministral 3 14B (latest)",
+            "family": "ministral",
+            "canonical_id": "mistral/ministral-3-14b-instruct-2512",
+            "open_weights": true,
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-3b-2512",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1",
+            "cached_input": "0.01",
+            "output": "0.1"
+          },
+          "limits": {
+            "max_input_tokens": 131072,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Ministral 3 3B",
+            "family": "ministral",
+            "canonical_id": "mistral/ministral-3-3b-instruct-2512",
+            "open_weights": true,
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-3b-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1",
+            "cached_input": "0.01",
+            "output": "0.1"
+          },
+          "limits": {
+            "max_input_tokens": 131072,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Ministral 3 3B (latest)",
+            "family": "ministral",
+            "canonical_id": "mistral/ministral-3-3b-instruct-2512",
+            "open_weights": true,
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-8b-2512",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.15",
+            "cached_input": "0.015",
+            "output": "0.15"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Ministral 3 8B",
+            "family": "ministral",
+            "canonical_id": "mistral/ministral-3-8b-instruct-2512",
+            "open_weights": true,
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-8b-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.15",
+            "cached_input": "0.015",
+            "output": "0.15"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Ministral 3 8B (latest)",
+            "family": "ministral",
+            "canonical_id": "mistral/ministral-3-8b-instruct-2512",
+            "open_weights": true,
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-embed",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1",
+            "cached_input": "0.01"
+          },
+          "limits": {
+            "max_input_tokens": 8000,
+            "max_output_tokens": 3072
+          },
+          "mode": "embedding",
+          "info": {
+            "name": "Mistral Embed",
+            "family": "mistral-embed",
+            "open_weights": false,
+            "release_date": "2023-12-11",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-large-2512",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.5",
+            "cached_input": "0.05",
+            "output": "1.5"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Large 3",
+            "family": "mistral-large",
+            "canonical_id": "mistral/mistral-large-2512",
+            "open_weights": true,
+            "knowledge_cutoff": "2023-10",
+            "release_date": "2025-12-02",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-large-4",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.7",
+            "cached_input": "0.07",
+            "output": "2.1"
+          },
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Large 4",
+            "family": "mistral-large",
+            "canonical_id": "mistral/mistral-large-4",
+            "open_weights": true,
+            "release_date": "2026-10-05",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-large-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.7",
+            "cached_input": "0.07",
+            "output": "2.1"
+          },
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Large (latest)",
+            "family": "mistral-large",
+            "canonical_id": "mistral/mistral-large-4",
+            "open_weights": true,
+            "release_date": "2026-10-05",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium-2604",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.5",
+            "cached_input": "0.15",
+            "output": "7.5"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Medium 3.5",
+            "family": "mistral-medium",
+            "open_weights": true,
+            "release_date": "2026-04-28",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.5",
+            "cached_input": "0.15",
+            "output": "7.5"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Medium (latest)",
+            "family": "mistral-medium",
+            "canonical_id": "mistral/mistral-medium-latest",
+            "open_weights": true,
+            "release_date": "2026-04-28",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-2603",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.15",
+            "cached_input": "0.015",
+            "output": "0.6"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 256000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Small 4",
+            "family": "mistral-small",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-06",
+            "release_date": "2026-03-16",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.15",
+            "cached_input": "0.015",
+            "output": "0.6"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 256000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Small (latest)",
+            "family": "mistral-small",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-06",
+            "release_date": "2026-03-16",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {},
+          "mode": "audio_transcription",
+          "info": {
+            "name": "Voxtral Mini (latest)",
+            "family": "voxtral-transcribe",
+            "open_weights": false,
+            "release_date": "2026-02-04",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-tts-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {},
+          "mode": "audio_speech",
+          "info": {
+            "name": "Voxtral Mini TTS (latest)",
+            "family": "voxtral-tts",
+            "open_weights": true,
+            "release_date": "2026-03-23",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "audio"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-small-2507",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1",
+            "output": "0.3"
+          },
+          "limits": {
+            "max_input_tokens": 32768,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Voxtral Small",
+            "family": "voxtral-small",
+            "open_weights": true,
+            "release_date": "2025-07-15",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "audio",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-small-latest",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1",
+            "output": "0.3"
+          },
+          "limits": {
+            "max_input_tokens": 32768,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Voxtral Small (latest)",
+            "family": "voxtral-small",
+            "open_weights": true,
+            "release_date": "2025-07-15",
+            "reasoning": false,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "audio",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "zai-glm-5-3",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.4",
+            "cached_input": "0.14",
+            "output": "4.4"
+          },
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.3",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.3",
+            "open_weights": true,
+            "release_date": "2026-08-14",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "mistral",
+          "model": "zai-glm-5-3-flash",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.15",
+            "cached_input": "0.03",
+            "output": "0.5"
+          },
+          "limits": {
+            "max_input_tokens": 1048576,
+            "max_output_tokens": 131072
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.3-Flash",
+            "family": "glm-flash",
+            "canonical_id": "zhipuai/glm-5.3-flash",
+            "open_weights": true,
+            "release_date": "2026-08-26",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "pdf"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=mistral"
+        },
+        {
+          "provider": "regolo",
+          "model": "apertus-70b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.46",
+            "output": "2.42"
+          },
+          "limits": {
+            "max_input_tokens": 30000,
+            "max_output_tokens": 30000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Apertus 70B",
+            "family": "apertus",
+            "canonical_id": "swiss-ai/apertus-70b",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-09",
+            "release_date": "2025-09-02",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "brick-v1-beta",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 15000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Brick v1 Beta",
+            "family": "model-router",
+            "open_weights": false,
+            "release_date": "2026-02-06",
+            "reasoning": false,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "deepseek-ocr-2",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 4000,
+            "max_output_tokens": 4000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "DeepSeek OCR 2",
+            "family": "deepseek-ocr",
+            "canonical_id": "deepseek/deepseek-ocr-2",
+            "open_weights": true,
+            "release_date": "2026-01-27",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "faster-whisper-large-v3",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 448,
+            "max_output_tokens": 448
+          },
+          "mode": "audio_transcription",
+          "info": {
+            "name": "Faster Whisper Large v3",
+            "family": "whisper",
+            "canonical_id": "openai/whisper-large-v3",
+            "open_weights": true,
+            "release_date": "2023-11-06",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "audio"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "gemma4-31b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.46",
+            "output": "2.42"
+          },
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 100000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Gemma 4 31B IT",
+            "family": "gemma",
+            "canonical_id": "google/gemma-4-31b-it",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-01",
+            "release_date": "2026-04-02",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "glm5.2",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "2.31",
+            "output": "6"
+          },
+          "limits": {
+            "max_input_tokens": 96000,
+            "max_output_tokens": 96000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GLM-5.2",
+            "family": "glm",
+            "canonical_id": "zhipuai/glm-5.2",
+            "open_weights": true,
+            "release_date": "2026-06-13",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "gpt-oss-120b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.1215",
+            "output": "4.7103"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GPT-OSS-120B",
+            "family": "gpt-oss",
+            "canonical_id": "openai/gpt-oss-120b",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-06",
+            "release_date": "2025-08-05",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "gpt-oss-20b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.11215",
+            "output": "0.47103"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "GPT-OSS-20B",
+            "family": "gpt-oss",
+            "canonical_id": "openai/gpt-oss-20b",
+            "open_weights": true,
+            "knowledge_cutoff": "2024-06",
+            "release_date": "2025-08-05",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "mistral-small-4-119b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.56075",
+            "output": "2.35515"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Mistral Small 4 119B",
+            "family": "mistral-small",
+            "canonical_id": "mistral/mistral-small-2603",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-06",
+            "release_date": "2026-03-16",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen-image",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.5",
+            "output": "2"
+          },
+          "limits": {
+            "max_input_tokens": 8192,
+            "max_output_tokens": 4096
+          },
+          "mode": "image_generation",
+          "info": {
+            "name": "Qwen-Image",
+            "family": "qwen-image",
+            "open_weights": false,
+            "release_date": "2026-03-01",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "image"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3-embedding-8b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1",
+            "output": "0.1"
+          },
+          "limits": {
+            "max_input_tokens": 32768,
+            "max_output_tokens": 8192
+          },
+          "mode": "embedding",
+          "info": {
+            "name": "Qwen3-Embedding-8B",
+            "family": "qwen-embedding",
+            "canonical_id": "alibaba/qwen3-embedding-8b",
+            "open_weights": true,
+            "release_date": "2025-06-05",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3-reranker-4b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.12",
+            "output": "0.12"
+          },
+          "limits": {
+            "max_input_tokens": 32768,
+            "max_output_tokens": 8192
+          },
+          "mode": "rerank",
+          "info": {
+            "name": "Qwen3-Reranker-4B",
+            "family": "qwen-reranker",
+            "open_weights": true,
+            "release_date": "2026-02-01",
+            "reasoning": false,
+            "tool_call": false,
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3.5-122b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.1215",
+            "output": "4.7103"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 16384
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.5-122B",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.5-122b-a10b",
+            "open_weights": true,
+            "release_date": "2026-02-23",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3.5-9b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.078505",
+            "output": "0.392525"
+          },
+          "limits": {
+            "max_input_tokens": 262144,
+            "max_output_tokens": 8192
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.5-9B",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.5-9b",
+            "open_weights": true,
+            "release_date": "2026-02-23",
+            "reasoning": true,
+            "tool_call": true,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3.8-27b",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.58",
+            "output": "2.42"
+          },
+          "limits": {
+            "max_input_tokens": 120000,
+            "max_output_tokens": 120000
+          },
+          "mode": "chat",
+          "info": {
+            "name": "Qwen3.8 27B",
+            "family": "qwen",
+            "canonical_id": "alibaba/qwen3.8-27b",
+            "open_weights": true,
+            "release_date": "2026-08-14",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
+            "input_modalities": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=regolo-ai"
+        }
+      ]
+    },
+    {
+      "id": "api:greenpt",
+      "kind": "api",
+      "provider": "greenpt",
+      "status": "ok",
+      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "records": [
+        {
+          "provider": "greenpt",
+          "model": "bge-multilingual-gemma2",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.11"
+          },
+          "limits": {
+            "max_input_tokens": 8000
+          },
+          "mode": "embedding",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4-flash-0731",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.14",
+            "cached_input": "0.04",
+            "output": "0.35"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4.1-flash",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.22",
+            "cached_input": "0.011",
+            "output": "1.1"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4.1-flash-1017",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.36",
+            "cached_input": "0.04",
+            "output": "1.45"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "gemma4",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.5",
+            "output": "1.5"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-caveman",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-caveman-lite",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-caveman-ultra",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-honey",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-honey-lite",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-honey-ultra",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-ponytail",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-ponytail-lite",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.2-ponytail-ultra",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.55",
+            "cached_input": "0.4",
+            "output": "4.6"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.1",
+            "cached_input": "0.275",
+            "output": "4.4"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.3-flash",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.11",
+            "cached_input": "0.022",
+            "output": "0.44"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "gpt-oss-120b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2",
+            "output": "0.7"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-embedding",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2"
+          },
+          "limits": {
+            "max_input_tokens": 32000
+          },
+          "mode": "embedding",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-embeddings",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2"
+          },
+          "limits": {
+            "max_input_tokens": 32000
+          },
+          "mode": "embedding",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-l",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.25",
+            "output": "0.8"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-l-raw",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.25",
+            "output": "0.8"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-r",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.35",
+            "output": "0.95"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-r-raw",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.35",
+            "output": "0.95"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-rerank",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.12"
+          },
+          "limits": {
+            "max_input_tokens": 32000
+          },
+          "mode": "rerank",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-s",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "hour",
+          "prices": {
+            "input": "0.23"
+          },
+          "limits": {},
+          "mode": "audio_transcription",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "green-s-pro",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "hour",
+          "prices": {
+            "input": "0.23"
+          },
+          "limits": {},
+          "mode": "audio_transcription",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k2.6",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.66",
+            "cached_input": "0.22",
+            "output": "3.75"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 256000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k2.7-code",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.77",
+            "cached_input": "0.198",
+            "output": "3.85"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 256000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "3.3",
+            "cached_input": "0.825",
+            "output": "16.5"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "kimi-k3.1-pro",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "3.3",
+            "cached_input": "0.825",
+            "output": "16.5"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 64000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "llama-3.3-70b-instruct",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.1",
+            "output": "1.1"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 16000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "metis",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.12"
+          },
+          "limits": {
+            "max_input_tokens": 32768
+          },
+          "mode": "chat",
+          "input_only": true,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "minimax-m2.5",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.44",
+            "cached_input": "0.11",
+            "output": "2.2"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 64000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "minimax-m3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.44",
+            "cached_input": "0.11",
+            "output": "2.2"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 64000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "mistral-medium-3.5-128b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.8",
+            "output": "9"
+          },
+          "limits": {
+            "max_input_tokens": 180000,
+            "max_output_tokens": 16000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "mistral-small-3.2-24b-instruct-2506",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2",
+            "output": "0.4"
+          },
+          "limits": {
+            "max_input_tokens": 128000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3-235b-a22b-instruct-2507",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.9",
+            "output": "2.7"
+          },
+          "limits": {
+            "max_input_tokens": 250000,
+            "max_output_tokens": 16000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3-embedding-8b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.25"
+          },
+          "limits": {
+            "max_input_tokens": 32000
+          },
+          "mode": "embedding",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3.5-397b-a17b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.7",
+            "output": "4.35"
+          },
+          "limits": {
+            "max_input_tokens": 250000,
+            "max_output_tokens": 16000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "qwen3.6-35b-a3b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.3",
+            "output": "1.8"
+          },
+          "limits": {
+            "max_input_tokens": 256000,
+            "max_output_tokens": 32000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        }
+      ]
+    },
+    {
+      "id": "api:regolo",
+      "kind": "api",
+      "provider": "regolo",
+      "status": "ok",
+      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "records": [
+        {
+          "provider": "regolo",
+          "model": "apertus-70b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "0.000001",
+            "output": "0.0000034"
+          },
+          "limits": {
+            "max_input_tokens": 30000,
+            "max_output_tokens": 30000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "fp16"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "brick-v1-beta",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "1e-7",
+            "output": "2e-7"
+          },
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 15000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {},
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "clef-flash",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "1.5e-7"
+          },
+          "limits": {
+            "max_input_tokens": 65536,
+            "max_output_tokens": 1024
+          },
+          "mode": "chat",
+          "input_only": true,
+          "info": {},
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "deepseek-ocr-2",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 4000,
+            "max_output_tokens": 4000
+          },
+          "mode": "ocr",
+          "input_only": false,
+          "info": {
+            "quantization": "fp16"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "deepseek-v4.1-flash",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "4.5e-7",
+            "output": "0.0000018"
+          },
+          "limits": {
+            "max_input_tokens": 750000,
+            "max_output_tokens": 96000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "nvfp4"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "faster-whisper-large-v3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "second",
+          "prices": {
+            "input": "0.00015"
+          },
+          "limits": {},
+          "mode": "audio_transcription",
+          "input_only": false,
+          "info": {},
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "gemma4-31b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "4e-7",
+            "output": "6e-7"
+          },
+          "limits": {
+            "max_input_tokens": 100000,
+            "max_output_tokens": 100000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "fp16"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "glm5.2",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "0.0000023",
+            "output": "0.0000069"
+          },
+          "limits": {
+            "max_input_tokens": 96000,
+            "max_output_tokens": 96000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "fp8"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "gpt-oss-120b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "2e-7",
+            "output": "7e-7"
+          },
+          "limits": {
+            "max_input_tokens": 30000,
+            "max_output_tokens": 90000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "mxfp4"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "gpt-oss-20b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "1e-7",
+            "output": "2e-7"
+          },
+          "limits": {
+            "max_input_tokens": 30000,
+            "max_output_tokens": 90000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "mxfp4"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "mistral-small-4-119b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "2e-7",
+            "output": "7e-7"
+          },
+          "limits": {
+            "max_input_tokens": 60000,
+            "max_output_tokens": 60000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {},
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "Qwen-Image",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {},
+          "limits": {},
+          "mode": "image_generation",
+          "input_only": false,
+          "info": {
+            "quantization": "fp16"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "Qwen3-Embedding-8B",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {},
+          "limits": {},
+          "mode": "embedding",
+          "input_only": false,
+          "info": {},
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "Qwen3-Reranker-4B",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 14000,
+            "max_output_tokens": 14000
+          },
+          "mode": "rerank",
+          "input_only": false,
+          "info": {
+            "quantization": "fp16"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3.5-122b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "6e-7",
+            "output": "0.0000034"
+          },
+          "limits": {
+            "max_input_tokens": 120000,
+            "max_output_tokens": 120000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "fp8"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3.5-9b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "1e-7",
+            "output": "2e-7"
+          },
+          "limits": {
+            "max_input_tokens": 80000,
+            "max_output_tokens": 120000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "fp16"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "qwen3.8-27b",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "5e-7",
+            "output": "0.0000034"
+          },
+          "limits": {
+            "max_input_tokens": 120000,
+            "max_output_tokens": 120000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "nvfp4"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        }
+      ]
+    },
+    {
+      "id": "api:infomaniak",
+      "kind": "api",
+      "provider": "infomaniak",
+      "status": "ok",
+      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "records": [
+        {
+          "provider": "infomaniak",
+          "model": "BAAI/bge-reranker-v2-m3",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.01"
+          },
+          "limits": {},
+          "mode": "rerank",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "bge_multilingual_gemma2",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.065"
+          },
+          "limits": {
+            "max_input_tokens": 8000
+          },
+          "mode": "embedding",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "flux",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "minute",
+          "prices": {
+            "input": "0.3"
+          },
+          "limits": {},
+          "mode": "image_generation",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "google/gemma-4-31B-it",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2",
+            "output": "0.4"
+          },
+          "limits": {
+            "max_input_tokens": 100000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "mini_lm_l12_v2",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 128
+          },
+          "mode": "embedding",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "mistralai/Ministral-3-14B-Instruct-2512",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.3",
+            "output": "0.4"
+          },
+          "limits": {
+            "max_input_tokens": 100000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "mistralai/Mistral-Small-4-119B-2603",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.2",
+            "output": "0.75"
+          },
+          "limits": {
+            "max_input_tokens": 256000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "moonshotai/Kimi-K2.6",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.6",
+            "output": "3"
+          },
+          "limits": {
+            "max_input_tokens": 256000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "photomaker",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "minute",
+          "prices": {
+            "input": "0.3"
+          },
+          "limits": {},
+          "mode": "image_generation",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "Qwen/Qwen3-Embedding-8B",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.07"
+          },
+          "limits": {
+            "max_input_tokens": 8192
+          },
+          "mode": "embedding",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "Qwen/Qwen3-Reranker-0.6B",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.009"
+          },
+          "limits": {},
+          "mode": "rerank",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "Qwen/Qwen3.5-397B-A17B-FP8",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.8",
+            "output": "3.6"
+          },
+          "limits": {
+            "max_input_tokens": 200000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "Qwen/Qwen3.8-27B-FP8",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.4",
+            "output": "3"
+          },
+          "limits": {
+            "max_input_tokens": 100000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "swiss-ai/Apertus-v1.5-70B",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.7",
+            "output": "2.5"
+          },
+          "limits": {
+            "max_input_tokens": 100000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "whisper",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "minute",
+          "prices": {
+            "input": "0.006"
+          },
+          "limits": {},
+          "mode": "audio_transcription",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
+        }
+      ]
+    },
+    {
+      "id": "api:mistral",
+      "kind": "api",
+      "provider": "mistral",
+      "status": "ok",
+      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "records": [
+        {
+          "provider": "mistral",
+          "model": "codestral-2508",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 256000
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "codestral-embed",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 8192
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "codestral-embed-2505",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 8192
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "codestral-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 256000
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "deepseek-v4-1-flash-1017",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "glm-5-2",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "glm-5-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "magistral-medium-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "magistral-small-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-14b-2512",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-14b-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-3b-2512",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 131072
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-3b-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 131072
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-8b-2512",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "ministral-8b-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-code-fim-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 256000
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-code-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 256000
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-embed",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 8192
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-embed-2312",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 8192
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-large-2512",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-large-4",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-large-4-0",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-large-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium-2604",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium-3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium-3-5",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium-3.5",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-medium-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-moderation-2603",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 131072
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-ocr-2512",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-ocr-3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-ocr-3-0",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-ocr-4",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-ocr-4-1",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-ocr-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-2603",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-small-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-vibe-cli-fast",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-vibe-cli-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "mistral-vibe-cli-with-tools",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 262144
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-2602",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 16384
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-realtime-2602",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 32768
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-realtime-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 32768
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-transcribe-3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 65536
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-transcribe-3-0",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 65536
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-transcribe-realtime-2602",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 32768
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-transcribe-realtime-3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 65536
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-transcribe-realtime-3-0",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 65536
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-tts-2603",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 4096
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-tts-3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 4096
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-tts-3-0",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 4096
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-mini-tts-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 4096
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-small-2507",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 32768
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-small-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 32768
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-small-transcribe-3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 65536
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "voxtral-small-transcribe-3-0",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 65536
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "zai-glm-5",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "zai-glm-5-2",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "zai-glm-5-3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "zai-glm-5-3-flash",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        },
+        {
+          "provider": "mistral",
+          "model": "zai-glm-latest",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {},
+          "limits": {
+            "max_input_tokens": 1048576
+          },
+          "source_url": "https://api.mistral.ai/v1/models"
+        }
+      ]
+    }
+  ],
+  "benchmark_sources": {
+    "epoch": {
+      "fetched_at": "2026-12-01T13:47:20.191Z"
+    },
+    "lmarena": {
+      "fetched_at": "2026-12-01T13:47:20.191Z"
+    }
+  },
+  "scores": {
+    "alibaba/qwen3-235b-a22b-instruct-2507": {
+      "capabilities": {
+        "value": 137.94,
+        "percentile": 47,
+        "ci": [
+          135.61,
+          140.02
+        ],
+        "source": "epoch",
+        "name": "Qwen3-235B-A22B-Instruct (Jul 2025)"
+      },
+      "coding": {
+        "value": 1472.1,
+        "percentile": 69,
+        "ci": [
+          1467.5,
+          1476.6
+        ],
+        "votes": 21604,
+        "source": "lmarena",
+        "name": "Qwen3-235B-A22B-Instruct (2507)"
+      }
+    },
+    "alibaba/qwen3.5-9b": {
+      "capabilities": {
+        "value": 139.51,
+        "percentile": 49,
+        "ci": [
+          137.29,
+          141.71
+        ],
+        "source": "epoch",
+        "name": "Qwen3.5-9B"
+      }
+    },
+    "alibaba/qwen3.5-122b-a10b": {
+      "coding": {
+        "value": 1458.5,
+        "percentile": 64,
+        "ci": [
+          1451.4,
+          1465.7
+        ],
+        "votes": 8086,
+        "source": "lmarena",
+        "name": "Qwen3.5-122B-A10B"
+      }
+    },
+    "alibaba/qwen3.5-397b-a17b": {
+      "capabilities": {
+        "value": 147.92,
+        "percentile": 68,
+        "ci": [
+          145.8,
+          150.03
+        ],
+        "source": "epoch",
+        "name": "Qwen3.5 397B-A17B"
+      },
+      "math": {
+        "value": 0.3287,
+        "percentile": 19,
+        "source": "epoch",
+        "name": "Qwen3.5 397B-A17B"
+      },
+      "coding": {
+        "value": 1490.6,
+        "percentile": 76,
+        "ci": [
+          1485.9,
+          1495.3
+        ],
+        "votes": 27410,
+        "source": "lmarena",
+        "name": "Qwen3.5-397B-A17B"
+      }
+    },
+    "alibaba/qwen3.6-35b-a3b": {
+      "capabilities": {
+        "value": 144.08,
+        "percentile": 59,
+        "ci": [
+          142.24,
+          145.92
+        ],
+        "source": "epoch",
+        "name": "Qwen 3.6 35B-A3B"
+      },
+      "math": {
+        "value": 0.2142,
+        "percentile": 13,
+        "source": "epoch",
+        "name": "Qwen 3.6 35B-A3B"
+      }
+    },
+    "alibaba/qwen3.8-27b": {
+      "capabilities": {
+        "value": 152.69,
+        "percentile": 76,
+        "ci": [
+          150.72,
+          154.76
+        ],
+        "source": "epoch",
+        "name": "Qwen 3.8 27B"
+      },
+      "coding": {
+        "value": 1497.7,
+        "percentile": 78,
+        "ci": [
+          1490.8,
+          1504.7
+        ],
+        "votes": 9898,
+        "source": "lmarena",
+        "name": "Qwen3.8-27B"
+      }
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "capabilities": {
+        "value": 154.45,
+        "percentile": 79,
+        "ci": [
+          152.54,
+          156.51
+        ],
+        "source": "epoch",
+        "name": "DeepSeek V4 Flash 0731"
+      },
+      "math": {
+        "value": 0.6057,
+        "percentile": 45,
+        "source": "epoch",
+        "name": "DeepSeek V4 Flash 0731"
+      }
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "capabilities": {
+        "value": 156.98,
+        "percentile": 85,
+        "ci": [
+          155.05,
+          159.13
+        ],
+        "source": "epoch",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "math": {
+        "value": 0.7091,
+        "percentile": 58,
+        "source": "epoch",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "coding": {
+        "value": 1525,
+        "percentile": 93,
+        "ci": [
+          1514.9,
+          1535.1
+        ],
+        "votes": 3693,
+        "source": "lmarena",
+        "name": "DeepSeek-V4.1-Flash-20260910 (Max)"
+      }
+    },
+    "google/gemma-3-27b-it": {
+      "capabilities": {
+        "value": 127.56,
+        "percentile": 35,
+        "ci": [
+          124.46,
+          130.33
+        ],
+        "source": "epoch",
+        "name": "Gemma 3 27B"
+      },
+      "coding": {
+        "value": 1357.8,
+        "percentile": 36,
+        "ci": [
+          1350.8,
+          1364.7
+        ],
+        "votes": 8006,
+        "source": "lmarena",
+        "name": "Gemma 3 27B IT"
+      }
+    },
+    "google/gemma-4-26b-a4b-it": {
+      "capabilities": {
+        "value": 141.59,
+        "percentile": 54,
+        "ci": [
+          139.12,
+          144.02
+        ],
+        "source": "epoch",
+        "name": "Gemma 4 26B A4B"
+      },
+      "coding": {
+        "value": 1482.8,
+        "percentile": 73,
+        "ci": [
+          1468,
+          1497.6
+        ],
+        "votes": 1437,
+        "source": "lmarena",
+        "name": "Gemma 4 26B A4B"
+      }
+    },
+    "google/gemma-4-31b-it": {
+      "capabilities": {
+        "value": 144.2,
+        "percentile": 60,
+        "ci": [
+          141.81,
+          146.67
+        ],
+        "source": "epoch",
+        "name": "Gemma 4 31B IT"
+      },
+      "coding": {
+        "value": 1502.4,
+        "percentile": 81,
+        "ci": [
+          1487.2,
+          1517.5
+        ],
+        "votes": 1407,
+        "source": "lmarena",
+        "name": "Gemma 4 31B"
+      }
+    },
+    "meta/llama-3.3-70b-instruct": {
+      "capabilities": {
+        "value": 126.18,
+        "percentile": 33,
+        "ci": [
+          123.13,
+          128.89
+        ],
+        "source": "epoch",
+        "name": "Llama 3.3 70B"
+      },
+      "coding": {
+        "value": 1345.8,
+        "percentile": 32,
+        "ci": [
+          1339.2,
+          1352.3
+        ],
+        "votes": 8730,
+        "source": "lmarena",
+        "name": "Llama 3.3 70B Instruct"
+      }
+    },
+    "minimax/minimax-m2.5": {
+      "coding": {
+        "value": 1446.3,
+        "percentile": 59,
+        "ci": [
+          1439.9,
+          1452.8
+        ],
+        "votes": 11225,
+        "source": "lmarena",
+        "name": "MiniMax-M2.5"
+      }
+    },
+    "minimax/minimax-m3": {
+      "capabilities": {
+        "value": 147.82,
+        "percentile": 68,
+        "ci": [
+          145.68,
+          149.94
+        ],
+        "source": "epoch",
+        "name": "MiniMax-M3"
+      },
+      "coding": {
+        "value": 1491.3,
+        "percentile": 76,
+        "ci": [
+          1485.9,
+          1496.6
+        ],
+        "votes": 21489,
+        "source": "lmarena",
+        "name": "MiniMax-M3"
+      }
+    },
+    "mistral/mistral-large-4": {
+      "capabilities": {
+        "value": 154.6,
+        "percentile": 79,
+        "ci": [
+          151.88,
+          157.42
+        ],
+        "source": "epoch",
+        "name": "Mistral Large 4"
+      },
+      "coding": {
+        "value": 1486.9,
+        "percentile": 74,
+        "ci": [
+          1474,
+          1499.7
+        ],
+        "votes": 2529,
+        "source": "lmarena",
+        "name": "Mistral Large 4"
+      }
+    },
+    "mistral/mistral-large-2512": {
+      "coding": {
+        "value": 1471.1,
+        "percentile": 68,
+        "ci": [
+          1466.5,
+          1475.8
+        ],
+        "votes": 22203,
+        "source": "lmarena",
+        "name": "Mistral Large 3"
+      }
+    },
+    "mistral/mistral-large-2411": {
+      "coding": {
+        "value": 1345.7,
+        "percentile": 32,
+        "ci": [
+          1336.8,
+          1354.6
+        ],
+        "votes": 4212,
+        "source": "lmarena",
+        "name": "Mistral Large (2411)"
+      }
+    },
+    "mistral/mistral-medium-2604": {
+      "capabilities": {
+        "value": 141.65,
+        "percentile": 55,
+        "ci": [
+          138.47,
+          144.68
+        ],
+        "source": "epoch",
+        "name": "Mistral Medium 3.5"
+      },
+      "coding": {
+        "value": 1478.1,
+        "percentile": 71,
+        "ci": [
+          1467.2,
+          1489
+        ],
+        "votes": 3236,
+        "source": "lmarena",
+        "name": "Mistral Medium 3.5"
+      }
+    },
+    "mistral/mistral-medium-2508": {
+      "coding": {
+        "value": 1453.6,
+        "percentile": 62,
+        "ci": [
+          1449,
+          1458.2
+        ],
+        "votes": 21388,
+        "source": "lmarena",
+        "name": "Mistral Medium 3.1 (2508)"
+      }
+    },
+    "mistral/mistral-medium-2505": {
+      "capabilities": {
+        "value": 132.82,
+        "percentile": 40,
+        "ci": [
+          130.24,
+          135.19
+        ],
+        "source": "epoch",
+        "name": "Mistral Medium 3"
+      },
+      "coding": {
+        "value": 1432.5,
+        "percentile": 54,
+        "ci": [
+          1424.4,
+          1440.5
+        ],
+        "votes": 5836,
+        "source": "lmarena",
+        "name": "Mistral Medium 3 (2505)"
+      }
+    },
+    "mistral/mistral-small-2506": {
+      "coding": {
+        "value": 1411.9,
+        "percentile": 50,
+        "ci": [
+          1401.9,
+          1422
+        ],
+        "votes": 3328,
+        "source": "lmarena",
+        "name": "Mistral Small 3.2 (2506)"
+      }
+    },
+    "mistral/open-mistral-nemo-2407": {
+      "capabilities": {
+        "value": 113.85,
+        "percentile": 23,
+        "ci": [
+          108.56,
+          118.54
+        ],
+        "source": "epoch",
+        "name": "Mistral NeMo"
+      }
+    },
+    "moonshotai/kimi-k2.6": {
+      "capabilities": {
+        "value": 151.74,
+        "percentile": 74,
+        "ci": [
+          150.01,
+          153.54
+        ],
+        "source": "epoch",
+        "name": "Kimi K2.6"
+      },
+      "math": {
+        "value": 0.602,
+        "percentile": 43,
+        "source": "epoch",
+        "name": "Kimi K2.6"
+      },
+      "coding": {
+        "value": 1516.1,
+        "percentile": 89,
+        "ci": [
+          1509.2,
+          1523
+        ],
+        "votes": 10933,
+        "source": "lmarena",
+        "name": "Kimi K2.6"
+      }
+    },
+    "moonshotai/kimi-k2.7-code": {
+      "capabilities": {
+        "value": 151.13,
+        "percentile": 73,
+        "ci": [
+          149.19,
+          153.15
+        ],
+        "source": "epoch",
+        "name": "Kimi K2.7 Code"
+      },
+      "math": {
+        "value": 0.5688,
+        "percentile": 39,
+        "source": "epoch",
+        "name": "Kimi K2.7 Code"
+      }
+    },
+    "moonshotai/kimi-k3": {
+      "capabilities": {
+        "value": 158.55,
+        "percentile": 89,
+        "ci": [
+          156.6,
+          160.68
+        ],
+        "source": "epoch",
+        "name": "Kimi K3"
+      },
+      "math": {
+        "value": 0.7598,
+        "percentile": 67,
+        "source": "epoch",
+        "name": "Kimi K3"
+      },
+      "coding": {
+        "value": 1537.3,
+        "percentile": 96,
+        "ci": [
+          1530.8,
+          1543.9
+        ],
+        "votes": 11065,
+        "source": "lmarena",
+        "name": "Kimi K3 (Max)"
+      }
+    },
+    "nvidia/nemotron-3-nano-30b-a3b": {
+      "coding": {
+        "value": 1361.4,
+        "percentile": 37,
+        "ci": [
+          1351.2,
+          1371.7
+        ],
+        "votes": 3314,
+        "source": "lmarena",
+        "name": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)"
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "capabilities": {
+        "value": 140.22,
+        "percentile": 50,
+        "ci": [
+          138.26,
+          142.01
+        ],
+        "source": "epoch",
+        "name": "gpt-oss-120b"
+      },
+      "coding": {
+        "value": 1389.3,
+        "percentile": 45,
+        "ci": [
+          1381.6,
+          1397
+        ],
+        "votes": 6387,
+        "source": "lmarena",
+        "name": "gpt-oss-120b"
+      }
+    },
+    "openai/gpt-oss-20b": {
+      "capabilities": {
+        "value": 134.93,
+        "percentile": 44,
+        "ci": [
+          132.39,
+          137.31
+        ],
+        "source": "epoch",
+        "name": "gpt-oss-20b"
+      },
+      "coding": {
+        "value": 1368.1,
+        "percentile": 39,
+        "ci": [
+          1355.1,
+          1381.2
+        ],
+        "votes": 2111,
+        "source": "lmarena",
+        "name": "gpt-oss-20b"
+      }
+    },
+    "zhipuai/glm-5.1": {
+      "capabilities": {
+        "value": 150.71,
+        "percentile": 72,
+        "ci": [
+          148.73,
+          152.7
+        ],
+        "source": "epoch",
+        "name": "GLM-5.1"
+      },
+      "math": {
+        "value": 0.3878,
+        "percentile": 27,
+        "source": "epoch",
+        "name": "GLM-5.1"
+      },
+      "coding": {
+        "value": 1512.1,
+        "percentile": 86,
+        "ci": [
+          1506.7,
+          1517.5
+        ],
+        "votes": 17988,
+        "source": "lmarena",
+        "name": "GLM-5.1"
+      }
+    },
+    "zhipuai/glm-5.2": {
+      "capabilities": {
+        "value": 153.05,
+        "percentile": 77,
+        "ci": [
+          151.4,
+          154.83
+        ],
+        "source": "epoch",
+        "name": "GLM-5.2"
+      },
+      "math": {
+        "value": 0.6232,
+        "percentile": 48,
+        "source": "epoch",
+        "name": "GLM-5.2"
+      },
+      "coding": {
+        "value": 1515.5,
+        "percentile": 88,
+        "ci": [
+          1509.5,
+          1521.6
+        ],
+        "votes": 14291,
+        "source": "lmarena",
+        "name": "GLM-5.2 (Max)"
+      }
+    },
+    "zhipuai/glm-5.3": {
+      "capabilities": {
+        "value": 157.03,
+        "percentile": 86,
+        "ci": [
+          154.95,
+          159.3
+        ],
+        "source": "epoch",
+        "name": "GLM-5.3"
+      },
+      "math": {
+        "value": 0.7239,
+        "percentile": 61,
+        "source": "epoch",
+        "name": "GLM-5.3"
+      },
+      "coding": {
+        "value": 1522.9,
+        "percentile": 92,
+        "ci": [
+          1515.4,
+          1530.3
+        ],
+        "votes": 8144,
+        "source": "lmarena",
+        "name": "GLM-5.3 (Max)"
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "capabilities": {
+        "value": 153.76,
+        "percentile": 78,
+        "ci": [
+          152.01,
+          155.6
+        ],
+        "source": "epoch",
+        "name": "GLM-5.3-Flash"
+      },
+      "math": {
+        "value": 0.5873,
+        "percentile": 41,
+        "source": "epoch",
+        "name": "GLM-5.3-Flash"
+      },
+      "coding": {
+        "value": 1527,
+        "percentile": 93,
+        "ci": [
+          1520.6,
+          1533.3
+        ],
+        "votes": 14221,
+        "source": "lmarena",
+        "name": "GLM-5.3-Flash"
+      }
+    }
+  },
+  "benchmarks": {
+    "capabilities": {
+      "source": "epoch",
+      "references": [
+        {
+          "family": "Claude Opus",
+          "name": "Claude Opus 5.5",
+          "value": 168.51
+        },
+        {
+          "family": "Claude Sonnet",
+          "name": "Claude Sonnet 5.5",
+          "value": 166.43
+        },
+        {
+          "family": "Claude Haiku",
+          "name": "Claude Haiku 5.5",
+          "value": 160.19
+        },
+        {
+          "family": "Claude Fable",
+          "name": "Claude Fable 5.2",
+          "value": 173.16
+        },
+        {
+          "family": "GPT Astra",
+          "name": "GPT-6.2 Astra",
+          "value": 171.64
+        },
+        {
+          "family": "GPT Sol",
+          "name": "GPT-6.2 Sol",
+          "value": 162.63
+        },
+        {
+          "family": "GPT Terra",
+          "name": "GPT-6.1 Terra",
+          "value": 167.35
+        },
+        {
+          "family": "GPT Luna",
+          "name": "GPT-6 Luna",
+          "value": 156.4
+        },
+        {
+          "family": "Gemini Argon",
+          "name": "Gemini 4 Argon",
+          "value": 166.52
+        },
+        {
+          "family": "Gemini Flash",
+          "name": "Gemini 3.8 Flash",
+          "value": 158.8
+        },
+        {
+          "family": "Best open weights",
+          "name": "Kimi K3.1 Pro",
+          "value": 161.11
+        }
+      ]
+    },
+    "coding": {
+      "source": "lmarena",
+      "references": [
+        {
+          "family": "Claude Opus",
+          "name": "Claude Opus 5.5 (High)",
+          "value": 1547.1
+        },
+        {
+          "family": "Claude Sonnet",
+          "name": "Claude Sonnet 5.5 (xHigh)",
+          "value": 1516
+        },
+        {
+          "family": "Claude Haiku",
+          "name": "Claude Haiku 5.5 (High)",
+          "value": 1487.7
+        },
+        {
+          "family": "Claude Fable",
+          "name": "Claude Fable 5.2 (Max)",
+          "value": 1525.4
+        },
+        {
+          "family": "GPT Astra",
+          "name": "GPT-6.2 Astra (Max)",
+          "value": 1516.3
+        },
+        {
+          "family": "GPT Sol",
+          "name": "GPT-6.2 Sol (Max)",
+          "value": 1513.9
+        },
+        {
+          "family": "GPT Terra",
+          "name": "GPT-6.1 Terra (Max)",
+          "value": 1540.6
+        },
+        {
+          "family": "GPT Luna",
+          "name": "GPT-6 Luna (Max)",
+          "value": 1504
+        },
+        {
+          "family": "Gemini Argon",
+          "name": "Gemini 4 Argon (High)",
+          "value": 1553.6
+        },
+        {
+          "family": "Gemini Flash",
+          "name": "Gemini 3.8 Flash (High)",
+          "value": 1529.9
+        },
+        {
+          "family": "Best open weights",
+          "name": "MiMo-V2.6-Pro",
+          "value": 1539.4
+        }
+      ]
+    },
+    "math": {
+      "source": "epoch",
+      "references": [
+        {
+          "family": "Claude Opus",
+          "name": "Claude Opus 5.5",
+          "value": 0.9603
+        },
+        {
+          "family": "Claude Sonnet",
+          "name": "Claude Sonnet 5.5",
+          "value": 0.9344
+        },
+        {
+          "family": "Claude Haiku",
+          "name": "Claude Haiku 5.5",
+          "value": 0.7904
+        },
+        {
+          "family": "Claude Fable",
+          "name": "Claude Fable 5.2",
+          "value": 1
+        },
+        {
+          "family": "GPT Astra",
+          "name": "GPT-6.2 Astra",
+          "value": 0.9751
+        },
+        {
+          "family": "GPT Sol",
+          "name": "GPT-6.1 Sol",
+          "value": 0.9861
+        },
+        {
+          "family": "GPT Terra",
+          "name": "GPT-6.1 Terra",
+          "value": 0.9566
+        },
+        {
+          "family": "GPT Luna",
+          "name": "GPT-6 Luna",
+          "value": 0.831
+        },
+        {
+          "family": "Gemini Argon",
+          "name": "Gemini 4 Argon",
+          "value": 0.9049
+        },
+        {
+          "family": "Gemini Flash",
+          "name": "Gemini 3.8 Flash",
+          "value": 0.7202
+        },
+        {
+          "family": "Best open weights",
+          "name": "Kimi K3.1 Pro",
+          "value": 0.8236
+        }
+      ]
+    }
+  }
+}

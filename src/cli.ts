@@ -3,7 +3,7 @@ import path from "node:path";
 import { parseArgs } from "node:util";
 import { type BenchmarkFetch, type SourceData, benchmarkFields, loadFamilies, matchBenchmarks } from "./benchmarks.js";
 import { buildOutputs } from "./build.js";
-import { collectSources, fetchPreviousCatalog } from "./collect.js";
+import { collectSources } from "./collect.js";
 import { loadOverlay, loadProviders } from "./config.js";
 import { loadLabs, loadProviderFacts } from "./facts.js";
 import { fetchJson } from "./http.js";
@@ -14,9 +14,8 @@ import { fetchEcb } from "./sources/ecb.js";
 import { fetchEpoch } from "./sources/epoch.js";
 import { fetchHfLicenses } from "./sources/huggingface.js";
 import { fetchLmarena } from "./sources/lmarena.js";
+import { fromCatalog, loadPrevious, serialize, toSnapshot } from "./snapshot.js";
 import { Warnings, toAnnotation } from "./warnings.js";
-
-const PAGES_URL = "https://lmgarret.github.io/eu-model-catalog";
 
 function benchmarkFetch(run: () => Promise<SourceData>, fetchedAt: string): Promise<BenchmarkFetch> {
   return run().then(
@@ -29,7 +28,8 @@ async function main(): Promise<void> {
   const { values } = parseArgs({
     options: {
       out: { type: "string", default: "dist" },
-      previous: { type: "string", default: process.env.PREVIOUS_CATALOG_URL ?? `${PAGES_URL}/catalog.json` },
+      /** A snapshot or a catalog, by path or URL. The deploy workflow commits data/snapshot.json after each build. */
+      previous: { type: "string", default: process.env.PREVIOUS_BUILD ?? "data/snapshot.json" },
     },
   });
   const root = process.cwd();
@@ -44,8 +44,8 @@ async function main(): Promise<void> {
   const families = await loadFamilies(path.join(root, "benchmarks.yaml"));
   const hfRepos = Object.values(labs).flatMap((l) => Object.values(l.models).flatMap((m) => (m.hf ? [m.hf] : [])));
 
-  const previous = await fetchPreviousCatalog(values.previous);
-  console.log(previous.note);
+  const { previous, note } = await loadPrevious(values.previous);
+  console.log(note);
 
   const [datasheet, rates, sources, hf, epoch, lmarena] = await Promise.all([
     fetchJson(BIFROST_DATASHEET_URL).then(
@@ -55,12 +55,12 @@ async function main(): Promise<void> {
       },
     ),
     fetchEcb().catch((err: unknown): Rates => {
-      const prev = previous.catalog?.exchange_rates;
+      const prev = previous?.exchange_rates;
       if (!prev) throw new HardError(`ECB rates unavailable and no previous rates: ${String(err)}`);
       warnings.add({ code: "source_failed", message: `ECB rates failed (${String(err)}); reusing rates of ${prev.date}` });
       return prev;
     }),
-    collectSources(providers, process.env, builtAt, previous.catalog, warnings),
+    collectSources(providers, process.env, builtAt, previous, warnings),
     fetchHfLicenses(hfRepos),
     benchmarkFetch(fetchEpoch, builtAt),
     benchmarkFetch(fetchLmarena, builtAt),
@@ -72,8 +72,8 @@ async function main(): Promise<void> {
     });
   }
 
-  const scores = matchBenchmarks(labs, { epoch, lmarena }, previous.catalog, warnings);
-  const benchmarks = benchmarkFields({ epoch, lmarena }, previous.catalog, families);
+  const scores = matchBenchmarks(labs, { epoch, lmarena }, previous, warnings);
+  const benchmarks = benchmarkFields({ epoch, lmarena }, previous, families);
 
   const { pricing, catalog } = buildOutputs(
     { builtAt, providers, overlay, facts, labs, hfLicenses: hf.licenses, scores, benchmarks, datasheet, rates, sources },
@@ -83,6 +83,7 @@ async function main(): Promise<void> {
   await mkdir(out, { recursive: true });
   await writeFile(path.join(out, "pricing.json"), JSON.stringify(pricing));
   await writeFile(path.join(out, "catalog.json"), `${JSON.stringify(catalog, null, 2)}\n`);
+  await writeFile(path.join(out, "snapshot.json"), serialize(toSnapshot(fromCatalog(catalog))));
 
   for (const w of warnings.items) console.log(toAnnotation(w));
   const ours = catalog.models.filter((m) => m.pricing_key).length;

@@ -3,11 +3,10 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { BEST_OPEN, type BenchmarkFetch, benchmarkFields, loadFamilies, matchBenchmarks, withPercentiles } from "../src/benchmarks.js";
 import { buildOutputs } from "../src/build.js";
-import type { Catalog } from "../src/catalog.js";
 import { parseCsv, parseEpoch } from "../src/sources/epoch.js";
 import { parseLmarena } from "../src/sources/lmarena.js";
 import { Warnings } from "../src/warnings.js";
-import { BUILT_AT, FIXTURES, ROOT, fixture, loadFixtureInputs } from "./helpers.js";
+import { BUILT_AT, FIXTURES, ROOT, fixture, loadFixtureInputs, viaSnapshot } from "./helpers.js";
 
 const text = (name: string) => readFileSync(path.join(FIXTURES, name), "utf8");
 const epoch = (): BenchmarkFetch => ({ ok: true, ...parseEpoch(text("epoch-eci.csv"), text("epoch-benchmarks.csv")), fetched_at: BUILT_AT });
@@ -85,7 +84,7 @@ describe("matchBenchmarks", () => {
     inputs.labs.mistral!.models["mistral-small-2506"]!.lmarena = "Mistral Small 3.2";
     const warnings = new Warnings();
     const failed: BenchmarkFetch = { ok: false, error: "HTTP 503" };
-    const scores = matchBenchmarks(inputs.labs, { epoch: epoch(), lmarena: failed }, previous as Catalog, warnings);
+    const scores = matchBenchmarks(inputs.labs, { epoch: epoch(), lmarena: failed }, viaSnapshot(previous), warnings);
     expect(scores["google/gemma-4-26b-a4b-it"]?.coding).toMatchObject({ value: 1482.5, stale_since: BUILT_AT });
     expect(scores["mistral/mistral-small-2506"]).toBeUndefined();
     expect(warnings.items.map((w) => w.code)).toEqual(["source_failed", "stale_data"]);
@@ -132,7 +131,7 @@ describe("benchmarkFields", () => {
     const fields = benchmarkFields({ epoch: source({ "Claude Opus 5.5": 168 }), lmarena: source({ "Claude Opus 5.5": 1548 }) }, undefined, families);
     const inputs = await loadFixtureInputs();
     const { catalog: previous } = buildOutputs({ ...inputs, benchmarks: fields }, new Warnings());
-    const stale = benchmarkFields({ epoch: source({}), lmarena: { ok: false, error: "HTTP 503" } }, previous as Catalog, families);
+    const stale = benchmarkFields({ epoch: source({}), lmarena: { ok: false, error: "HTTP 503" } }, viaSnapshot(previous), families);
     expect(stale.coding).toMatchObject({ stale_since: BUILT_AT, references: fields.coding?.references });
     expect(stale.capabilities).toMatchObject({ references: [] });
   });

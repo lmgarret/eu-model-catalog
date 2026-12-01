@@ -12,6 +12,7 @@
     "build": "pnpm build:site && pnpm build:data",
     "build:site": "vite build",
     "build:data": "tsx src/cli.ts",
+    "snapshot": "tsx src/snapshot.ts",
     "test": "vitest run",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit && svelte-check --tsconfig site/tsconfig.json --fail-on-warnings"

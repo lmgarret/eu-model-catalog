@@ -64,7 +64,9 @@ pnpm test         # also: pnpm lint, pnpm typecheck
 
 `pnpm build:site` empties `dist/`, so run it before `pnpm build:data`.
 
-No secrets are needed. Without `INFOMANIAK_TOKEN` or `MISTRAL_API_KEY`, those provider APIs are skipped with a warning, and the build reuses their records from the published `catalog.json` when it can. `REGOLO_API_KEY` is optional.
+No secrets are needed. Without `INFOMANIAK_TOKEN` or `MISTRAL_API_KEY`, those provider APIs are skipped with a warning, and the build reuses their records from `data/snapshot.json` when it can. `REGOLO_API_KEY` is optional.
+
+The deploy workflow runs every morning. `data/snapshot.json` holds what the build fetched: each source's records, the ECB rates and the benchmark scores, with fetch times once per source and nothing derived (no USD prices, no provenance). After each deploy on `main`, the workflow commits the new snapshot if anything other than fetch times changed, with a message listing added, removed and repriced models, source status changes and new rates. So `git log -p data/` is the history of the data. The next build falls back to that file when a source fails (`--previous` also takes a published `catalog.json`, by path or URL).
 
 ## Project layout
 
