@@ -1,12 +1,13 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { BuildInputs } from "../src/build.js";
-import type { SourceState } from "../src/catalog.js";
+import type { Catalog, SourceState } from "../src/catalog.js";
 import { normalizeRecords } from "../src/collect.js";
 import { loadOverlay, loadProviders } from "../src/config.js";
 import { loadLabs, loadProviderFacts } from "../src/facts.js";
 import { parseDatasheet } from "../src/sources/bifrost.js";
 import { parseEcb } from "../src/sources/ecb.js";
+import { type Previous, fromCatalog, fromSnapshot, toSnapshot } from "../src/snapshot.js";
 import { parseModelsDev } from "../src/sources/modelsdev.js";
 import { PROVIDER_APIS } from "../src/sources/providers/index.js";
 
@@ -61,4 +62,9 @@ export async function loadFixtureInputs(): Promise<BuildInputs> {
     rates: parseEcb(readFileSync(path.join(FIXTURES, "ecb.xml"), "utf8")),
     sources,
   };
+}
+
+/** A catalog as the next build sees it: through the committed snapshot. */
+export function viaSnapshot(catalog: Catalog): Previous {
+  return fromSnapshot(toSnapshot(fromCatalog(catalog)));
 }

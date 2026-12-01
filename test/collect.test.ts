@@ -2,13 +2,13 @@ import { describe, expect, it } from "vitest";
 import { buildOutputs } from "../src/build.js";
 import { resolveSource } from "../src/collect.js";
 import { Warnings } from "../src/warnings.js";
-import { loadFixtureInputs } from "./helpers.js";
+import { BUILT_AT, loadFixtureInputs, viaSnapshot } from "./helpers.js";
 
 const spec = { id: "api:greenpt", kind: "api" as const, provider: "greenpt" as const };
 
 async function previousCatalog() {
   const inputs = await loadFixtureInputs();
-  return buildOutputs(inputs, new Warnings()).catalog;
+  return viaSnapshot(buildOutputs(inputs, new Warnings()).catalog);
 }
 
 describe("resolveSource", () => {
@@ -18,9 +18,9 @@ describe("resolveSource", () => {
     const state = resolveSource(spec, { ok: false, skipped: false, error: "HTTP 503" }, previous, warnings);
 
     expect(state.status).toBe("stale");
-    expect(state.stale_since).toBe(previous.built_at);
+    expect(state.stale_since).toBe(BUILT_AT);
     expect(state.records.length).toBeGreaterThan(0);
-    expect(state.records.every((r) => r.stale_since === previous.built_at)).toBe(true);
+    expect(state.records.every((r) => r.stale_since === BUILT_AT)).toBe(true);
     expect(warnings.items.map((w) => w.code)).toEqual(["source_failed", "stale_data"]);
   });
 
@@ -30,10 +30,10 @@ describe("resolveSource", () => {
     const second = resolveSource(
       spec,
       { ok: false, skipped: false, error: "still down" },
-      { ...previous, built_at: "2026-10-23T05:00:00.000Z", sources: [first] },
+      { ...previous, sources: [first] },
       new Warnings(),
     );
-    expect(second.stale_since).toBe(previous.built_at);
+    expect(second.stale_since).toBe(BUILT_AT);
   });
 
   it("carries stale_since into the merged catalog", async () => {
@@ -44,7 +44,7 @@ describe("resolveSource", () => {
     );
     const { catalog } = buildOutputs(inputs, new Warnings());
     const greenL = catalog.models.find((m) => m.model === "green-l")!;
-    expect(greenL.prices.input_cost_per_token).toMatchObject({ source: "api", stale_since: previous.built_at });
+    expect(greenL.prices.input_cost_per_token).toMatchObject({ source: "api", stale_since: BUILT_AT });
   });
 
   it("handles a first run without a previous catalog", () => {

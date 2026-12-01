@@ -52,6 +52,10 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: snapshot
+          path: dist/snapshot.json
 
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -66,3 +70,37 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Commits the inputs of what was just deployed to data/snapshot.json, so data changes show in git
+  # and the next build falls back to them. Pushes made with GITHUB_TOKEN don't trigger another run.
+  snapshot:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v8
+        with:
+          name: snapshot
+          path: built
+      - name: Commit the snapshot if the data changed
+        run: |
+          pnpm --silent snapshot built/snapshot.json data/snapshot.json > "$RUNNER_TEMP/message"
+          if [ ! -s "$RUNNER_TEMP/message" ]; then echo "Only fetch times changed; nothing to commit."; exit 0; fi
+          cat "$RUNNER_TEMP/message"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json
+          git commit -F "$RUNNER_TEMP/message"
+          git pull --rebase origin main
+          git push origin HEAD:main

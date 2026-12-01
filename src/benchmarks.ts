@@ -1,9 +1,9 @@
 import { readFile } from "node:fs/promises";
 import { parse } from "yaml";
 import { z } from "zod";
-import type { Catalog } from "./catalog.js";
 import type { Labs } from "./facts.js";
 import { HardError } from "./model.js";
+import type { Previous } from "./snapshot.js";
 import type { Warnings } from "./warnings.js";
 
 /** Chat models only. `capabilities` and `math` come from Epoch AI, `coding` from LMArena. */
@@ -88,13 +88,13 @@ export type BenchmarkFetch = ({ ok: true; fetched_at: string } & SourceData) | {
 
 /**
  * Scores per canonical id, for lab models that give their name at a source (`epoch`, `lmarena` in
- * labs/). Names match exactly. A failed source reuses the previous catalog's scores for the same
+ * labs/). Names match exactly. A failed source reuses the previous build's scores for the same
  * names, marked `stale_since`.
  */
 export function matchBenchmarks(
   labs: Labs,
   fetched: Record<BenchmarkSource, BenchmarkFetch>,
-  previous: Catalog | undefined,
+  previous: Previous | undefined,
   warnings: Warnings,
 ): Record<string, Scores> {
   const out: Record<string, Scores> = {};
@@ -125,7 +125,7 @@ export function matchBenchmarks(
             if (s) scores[b] = { ...s, source, name, at: f.fetched_at };
           }
         } else {
-          const prev = previous?.labs[lab]?.models[slug]?.scores ?? {};
+          const prev = previous?.scores[`${lab}/${slug}`] ?? {};
           for (const b of BENCHMARKS) {
             const s = prev[b];
             if (s?.source !== source || s.name !== name) continue;
@@ -196,11 +196,11 @@ function latest(entries: [string, number][], family: Family): { name: string; va
 
 /**
  * Each benchmark's reference models: the latest of each family and the best open-weight model.
- * A failed source reuses the previous catalog's, marked `stale_since`.
+ * A failed source reuses the previous build's, marked `stale_since`.
  */
 export function benchmarkFields(
   fetched: Record<BenchmarkSource, BenchmarkFetch>,
-  previous: Catalog | undefined,
+  previous: Previous | undefined,
   families: Family[],
 ): Fields {
   const out: Fields = {};

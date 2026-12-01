@@ -1,10 +1,11 @@
-import { type Catalog, type SourceState, catalogSchema } from "./catalog.js";
+import type { SourceState } from "./catalog.js";
 import type { ProvidersConfig } from "./config.js";
 import { fetchJson } from "./http.js";
 import { HardError, type ModelRecord, modelRecordSchema } from "./model.js";
 import { MODELS_DEV_URL, parseModelsDev } from "./sources/modelsdev.js";
 import { providerApi } from "./sources/providers/index.js";
 import type { ProviderApi } from "./sources/providers/types.js";
+import type { Previous } from "./snapshot.js";
 import type { Warnings } from "./warnings.js";
 
 export type FetchOutcome =
@@ -19,12 +20,12 @@ export interface SourceSpec {
 
 /**
  * Turns a fetch outcome into a source state. A failed or skipped source reuses its records
- * from the previously published catalog, marked `stale_since`, so one outage doesn't drop a provider.
+ * from the previous build, marked `stale_since`, so one outage doesn't drop a provider.
  */
 export function resolveSource(
   spec: SourceSpec,
   outcome: FetchOutcome,
-  previous: Catalog | undefined,
+  previous: Previous | undefined,
   warnings: Warnings,
 ): SourceState {
   if (outcome.ok) return { ...spec, status: "ok", fetched_at: outcome.fetched_at, records: outcome.records };
@@ -38,7 +39,7 @@ export function resolveSource(
   if (!prev) {
     return { ...spec, status: outcome.skipped ? "skipped" : "failed", error: outcome.error, records: [] };
   }
-  const staleSince = prev.stale_since ?? prev.fetched_at ?? previous!.built_at;
+  const staleSince = prev.stale_since ?? prev.fetched_at ?? previous?.built_at ?? "an unknown date";
   warnings.add({
     code: "stale_data",
     provider: spec.provider,
@@ -97,7 +98,7 @@ export async function collectSources(
   providers: ProvidersConfig,
   env: NodeJS.ProcessEnv,
   fetchedAt: string,
-  previous: Catalog | undefined,
+  previous: Previous | undefined,
   warnings: Warnings,
 ): Promise<SourceState[]> {
   const jobs: [SourceSpec, Promise<FetchOutcome>][] = [
@@ -112,15 +113,4 @@ export async function collectSources(
   ];
   const outcomes = await Promise.all(jobs.map(([, job]) => job));
   return jobs.map(([spec], i) => resolveSource(spec, outcomes[i]!, previous, warnings));
-}
-
-/** The previously published catalog, or undefined on the first run or if it can't be read. */
-export async function fetchPreviousCatalog(url: string): Promise<{ catalog?: Catalog; note: string }> {
-  try {
-    const result = catalogSchema.safeParse(await fetchJson(url));
-    if (!result.success) return { note: `previous catalog at ${url} doesn't match the current schema; no fallback` };
-    return { catalog: result.data, note: `previous catalog built at ${result.data.built_at}` };
-  } catch (err) {
-    return { note: `no previous catalog at ${url} (${errorMessage(err)}); no fallback` };
-  }
 }

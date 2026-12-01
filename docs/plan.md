@@ -100,7 +100,7 @@ Steps:
    - an API returns a currency that differs from the pinned one
    - schema validation fails on the overlay
    - the output fails its own schema check
-7. **Fallback:** if a provider API is unreachable, reuse that provider's records from the previously published `catalog.json` (fetched from the Pages URL), mark them `stale_since`, and warn. One provider's outage must not break the build.
+7. **Fallback:** if a provider API is unreachable, reuse that provider's records from the committed `data/snapshot.json`, the previous build's fetched inputs, mark them `stale_since`, and warn. One provider's outage must not break the build.
 
 Outputs (in the site's static folder):
 
