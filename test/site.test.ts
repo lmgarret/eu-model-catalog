@@ -5,6 +5,7 @@ import { Warnings } from "../src/warnings.js";
 import { isStale } from "../site/src/lib/facts.js";
 import { fromUsd, money, tokens } from "../site/src/lib/format.js";
 import { groupModels, toOffer } from "../site/src/lib/models.js";
+import { belowRelease } from "../site/src/lib/quantization.js";
 import { defaultWeights, isLimited, score } from "../site/src/lib/scores.js";
 import { loadFixtureInputs } from "./helpers.js";
 
@@ -138,6 +139,17 @@ describe("model groups", () => {
     expect(whisper.other!.usd).toBeCloseTo(0.00016851 * 60);
     // Unattributed models stay on their own.
     expect(groups.find((g) => g.key === "regolo/brick-v1-beta")?.canonical).toBeNull();
+  });
+});
+
+describe("quantization", () => {
+  it("flags hosts serving fewer bits than the release, counting releases above 16 bits as 16", () => {
+    expect(belowRelease("nvfp4", "fp8")).toBe(true);
+    expect(belowRelease("fp8", "fp8")).toBe(false);
+    expect(belowRelease("fp8", "bf16")).toBe(true);
+    expect(belowRelease("bf16", "fp32")).toBe(false);
+    expect(belowRelease("fp8", undefined)).toBe(false);
+    expect(belowRelease(undefined, "bf16")).toBe(false);
   });
 });
 

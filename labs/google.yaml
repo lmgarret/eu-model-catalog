@@ -23,6 +23,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: google/gemma-4-26B-A4B-it
+    release_precision: bf16
     epoch: Gemma 4 26B A4B
     lmarena: Gemma 4 26B A4B
     source: https://ai.google.dev/gemma/docs/gemma_4_license
@@ -32,6 +33,7 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: google/gemma-4-31B-it
+    release_precision: bf16
     epoch: Gemma 4 31B IT
     lmarena: Gemma 4 31B
     source: https://ai.google.dev/gemma/docs/gemma_4_license

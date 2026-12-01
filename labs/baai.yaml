@@ -8,6 +8,7 @@ models:
     license: MIT
     open_weights: true
     hf: BAAI/bge-m3
+    release_precision: fp32
     source: https://huggingface.co/BAAI/bge-m3
     checked: 2026-12-01
   bge-multilingual-gemma2:
@@ -15,6 +16,7 @@ models:
     license: Gemma Terms of Use
     open_weights: true
     hf: BAAI/bge-multilingual-gemma2
+    release_precision: fp32
     source: https://huggingface.co/BAAI/bge-multilingual-gemma2
     checked: 2026-10-22
     note: Built on Gemma 2, so it inherits the Gemma license.
@@ -23,5 +25,6 @@ models:
     license: Apache-2.0
     open_weights: true
     hf: BAAI/bge-reranker-v2-m3
+    release_precision: fp32
     source: https://huggingface.co/BAAI/bge-reranker-v2-m3
     checked: 2026-10-22

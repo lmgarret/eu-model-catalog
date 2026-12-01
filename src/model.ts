@@ -26,6 +26,24 @@ export const MODES = [
 ] as const;
 export type Mode = (typeof MODES)[number];
 
+/** Weight precisions, from highest to lowest. */
+export const QUANTIZATIONS = ["fp32", "bf16", "fp16", "fp8", "int8", "nvfp4", "mxfp4", "int4"] as const;
+export type Quantization = (typeof QUANTIZATIONS)[number];
+
+/** Bits per weight, to tell whether a host serves a model below its release precision. */
+export const QUANTIZATION_BITS: Record<Quantization, number> = { fp32: 32, bf16: 16, fp16: 16, fp8: 8, int8: 8, nvfp4: 4, mxfp4: 4, int4: 4 };
+
+/** A precision as sources spell it (`FP8`, `NVFP4`...), or undefined when it isn't one we know. */
+export function parseQuantization(value: string | null | undefined): Quantization | undefined {
+  const v = value?.toLowerCase();
+  return (QUANTIZATIONS as readonly string[]).includes(v ?? "") ? (v as Quantization) : undefined;
+}
+
+/** The precision a model id ends with, e.g. `Qwen/Qwen3.5-122B-A10B-FP8`. */
+export function quantizationFromId(model: string): Quantization | undefined {
+  return parseQuantization(/[-_.]([a-z]+\d+)$/i.exec(model)?.[1]);
+}
+
 /** A decimal amount kept as a string so no float math happens on it. */
 export const decimalString = z.string().regex(/^\d+(\.\d+)?(e-?\d+)?$/i, "not a non-negative decimal");
 
@@ -50,6 +68,8 @@ export const modelInfoSchema = z
     structured_output: z.boolean(),
     input_modalities: z.array(z.string()),
     output_modalities: z.array(z.string()),
+    /** The weight precision this host serves. */
+    quantization: z.enum(QUANTIZATIONS),
   })
   .partial();
 export type ModelInfo = z.infer<typeof modelInfoSchema>;

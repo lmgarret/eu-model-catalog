@@ -1,4 +1,5 @@
-import type { Catalog, CatalogModel, Scores } from "./types.js";
+import { belowRelease } from "./quantization.js";
+import type { Catalog, CatalogModel, Quantization, Scores } from "./types.js";
 
 export interface OtherPrice {
   /** USD per `per`. */
@@ -26,6 +27,10 @@ export interface Offer {
   billable: boolean;
   /** Prices reused from an earlier build. */
   staleSince?: string;
+  /** The weight precision the host serves, when it says. */
+  quantization?: Quantization;
+  /** Served with fewer bits than the lab released; set by `groupModels`. */
+  belowRelease: boolean;
   m: CatalogModel;
 }
 
@@ -49,6 +54,8 @@ export interface ModelGroup {
   audio?: boolean;
   /** Benchmark scores of the lab's model. */
   scores?: Scores;
+  /** The precision the lab released the weights in. */
+  releasePrecision?: Quantization;
   offers: Offer[];
 }
 
@@ -82,6 +89,8 @@ export function toOffer(m: CatalogModel, today: string): Offer {
     deprecated: deprecation !== undefined && deprecation <= today,
     billable: m.pricing_key !== null,
     staleSince: Object.values(m.prices).find((p) => p.stale_since)?.stale_since,
+    quantization: m.info.quantization?.value,
+    belowRelease: false,
     m,
   };
 }
@@ -110,6 +119,7 @@ export function groupModels(catalog: Catalog, offers: Offer[]): ModelGroup[] {
         knowledge: labModel?.knowledge_cutoff,
         released: labModel?.release_date,
         scores: labModel?.scores,
+        releasePrecision: labModel?.release_precision,
         offers: [],
       };
       groups.set(key, g);
@@ -124,7 +134,7 @@ export function groupModels(catalog: Catalog, offers: Offer[]): ModelGroup[] {
     g.reasoning ||= i.reasoning?.value;
     g.vision ||= i.input_modalities?.value.includes("image");
     g.audio ||= i.input_modalities?.value.includes("audio");
-    g.offers.push(o);
+    g.offers.push({ ...o, belowRelease: belowRelease(o.quantization, g.releasePrecision) });
   }
   return [...groups.values()];
 }

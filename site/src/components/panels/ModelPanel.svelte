@@ -7,11 +7,13 @@
   import { Badge } from "$lib/components/ui/badge/index.js";
   import { MODE_LABEL, breakable, date, flag, fromUsd, money, tokens } from "$lib/format.js";
   import { groupStats } from "$lib/models.js";
+  import { QUANT_INFO, quantLabel } from "$lib/quantization.js";
   import { app, href, peek } from "$lib/state.svelte.js";
   import BenchmarkCards from "../BenchmarkCards.svelte";
   import CopyButton from "../CopyButton.svelte";
   import Logo from "../Logo.svelte";
   import OfferSources from "../OfferSources.svelte";
+  import QuantBadge from "../QuantBadge.svelte";
   import ScoreBadge from "../ScoreBadge.svelte";
 
   let { id }: { id: string } = $props();
@@ -56,6 +58,7 @@
     {#if g.openWeights !== undefined}
       <span class="rounded-full px-2.5 py-1 {g.openWeights ? 'bg-good/12 text-good' : 'bg-muted text-muted-foreground'}">{g.openWeights ? "Open weights" : "Closed weights"}</span>
     {/if}
+    {#if g.releasePrecision}<span class="bg-muted rounded-full px-2.5 py-1" title="The lab's release. {QUANT_INFO[g.releasePrecision]}">Released in {quantLabel(g.releasePrecision)}</span>{/if}
     {#if g.license}<a href={g.licenseUrl} target="_blank" rel="noreferrer" class="bg-muted hover:text-foreground rounded-full px-2.5 py-1">{g.license}</a>{/if}
     {#each FEATURES as [key, label, Icon] (key)}
       {#if g[key]}<span class="bg-muted inline-flex items-center gap-1.5 rounded-full px-2.5 py-1"><Icon class="size-3" />{label}</span>{/if}
@@ -84,6 +87,7 @@
               {:else if o.deprecation}<Badge variant="outline" class="text-warn">until {date(o.deprecation)}</Badge>{/if}
               {#if !o.billable}<Badge variant="outline">unpriced</Badge>{/if}
               {#if o.staleSince}<Badge variant="outline" class="text-warn">stale prices</Badge>{/if}
+              <QuantBadge offer={o} release={g.releasePrecision} />
             </div>
             <div class="text-muted-foreground flex items-center gap-0.5 font-mono text-xs">
               <span>{#each breakable(o.bifrostId) as part, i (i)}{part}<wbr />{/each}</span>

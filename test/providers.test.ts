@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { ProviderConfig } from "../src/config.js";
-import { HardError } from "../src/model.js";
+import { HardError, parseQuantization, quantizationFromId } from "../src/model.js";
 import { parseModelsDev } from "../src/sources/modelsdev.js";
 import { PROVIDER_APIS } from "../src/sources/providers/index.js";
 import { BUILT_AT, fixture, loadFixtureInputs } from "./helpers.js";
@@ -60,6 +60,22 @@ describe("regolo", () => {
 
   it("keeps the API's model casing", () => {
     expect(records.map((r) => r.model)).toContain("Qwen3-Embedding-8B");
+  });
+
+  it("reads the quantization, lowercased, and drops null", () => {
+    expect(records.find((r) => r.model === "apertus-70b")?.info?.quantization).toBe("fp16");
+    expect(records.find((r) => r.model === "brick-v1-beta")?.info?.quantization).toBeUndefined();
+  });
+});
+
+describe("quantization", () => {
+  it("parses known precisions from source spellings and model id suffixes", () => {
+    expect(parseQuantization("NVFP4")).toBe("nvfp4");
+    expect(parseQuantization("Q4_K_M")).toBeUndefined();
+    expect(quantizationFromId("Qwen/Qwen3.5-122B-A10B-FP8")).toBe("fp8");
+    expect(quantizationFromId("nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16")).toBe("bf16");
+    expect(quantizationFromId("deepseek-v3")).toBeUndefined();
+    expect(quantizationFromId("glm-5.3")).toBeUndefined();
   });
 });
 

@@ -43,6 +43,7 @@
         ["Released", m.info.release_date],
         ["Input", m.info.input_modalities],
         ["Output", m.info.output_modalities],
+        ["Quantization", m.info.quantization ? { ...m.info.quantization, value: m.info.quantization.value.toUpperCase() } : { value: "not published", source: "", url: undefined }],
       ] as const
     ).filter(([, f]) => f !== undefined),
   );
