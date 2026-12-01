@@ -194,12 +194,14 @@ export const CRITERIA: Record<ScoreKind, Criterion[]> = {
     },
     {
       id: "co2",
-      label: "Published CO₂ per request",
+      label: "Published per-request footprint",
       weight: 10,
-      rule: "publishes gCO₂ per request or per tokens",
+      rule: "publishes gCO₂ per request or per tokens, or reports the energy of each request",
       rate: (f) => {
         const c = f.sustainability.co2?.value;
-        return c && { value: 1, reason: `${c.grams} g per ${c.per === "request" ? "request" : "1M tokens"}` };
+        if (c) return { value: 1, reason: `${c.grams} g CO₂ per ${c.per === "request" ? "request" : "1M tokens"}` };
+        const e = f.sustainability.energy_per_request?.value;
+        return e === undefined ? undefined : { value: e ? 1 : 0, reason: e ? "energy reported per request" : "not reported" };
       },
     },
     {

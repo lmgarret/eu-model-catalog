@@ -78,6 +78,11 @@ sustainability:
     note: Scaleway Paris DC5 2024 figure (Scaleway Impact Report 2025). Verda Helsinki sites 1.2 to 1.3.
     source: https://docs.greenpt.ai/sustainability
     checked: 2026-10-22
+  energy_per_request:
+    value: true
+    note: Energy is shown per prompt, per API call, per session and as an account total, returned in the API and exportable from the dashboard. GreenPT's own estimate from NVIDIA and hardware data, not a measurement; emissions use hourly carbon intensity from Nodera.
+    source: https://greenpt.com/sustainability
+    checked: 2026-12-01
 
 operations:
   sla:

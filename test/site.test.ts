@@ -85,6 +85,13 @@ describe("scores", () => {
     expect(() => facts({ privacy: { dpa: dpa("nope") } })).toThrow();
   });
 
+  it("counts a CO₂ figure or per-request energy reporting as a published footprint", () => {
+    expect(part("eco", { sustainability: { co2: claim({ grams: 1, per: "request" }) } }, "co2")).toBe(1);
+    expect(part("eco", { sustainability: { energy_per_request: claim(true) } }, "co2")).toBe(1);
+    expect(part("eco", { sustainability: { energy_per_request: claim(false) } }, "co2")).toBe(0);
+    expect(part("eco", {}, "co2")).toBeUndefined();
+  });
+
   it("gives half credit for certifications only the host holds", () => {
     expect(part("eco", { jurisdiction: { certifications: claim(["ISO 14001"]) } }, "env_cert")).toBe(1);
     expect(part("eco", { jurisdiction: { certifications: claim([]), host_certifications: claim(["ISO50001"]) } }, "env_cert")).toBe(0.5);

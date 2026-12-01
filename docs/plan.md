@@ -148,7 +148,7 @@ Svelte 5 with plain Vite (one page, so no SvelteKit), relative base path. It fet
 **Scores.** Computed in the browser from the provider facts, so the rubric can change without a rebuild. Each criterion rates 0–1 and counts by its weight; unknown facts count as 0, and the coverage (share of weight backed by a fact) is shown next to the score; below 50% coverage the score is greyed and marked "limited data". Privacy assumes the provider's maximum privacy reachable with self-serve steps; steps on request or for enterprise contracts are shown but not counted. Users can change the weights.
 
 - Privacy: training on data (20), retention (20), ZDR (10), DPA by how you get it, less without a public sub-processor list (10), European legal entity (10), no US CLOUD Act exposure through the parent or the hosting companies (15), European regions (5), independently verified: ISO 27701/27018, SOC 2 or a ZDR audit, ISO 27001 half (10).
-- Eco: renewable share × backing (35; certificates 0.6, unstated backing 0.4, so disclosing never lowers a score), PUE (25), heat reuse (20), published CO₂ figure (10), ISO 14001/50001 (10).
+- Eco: renewable share × backing (35; certificates 0.6, unstated backing 0.4, so disclosing never lowers a score), PUE (25), heat reuse (20), published per-request footprint: a CO₂ figure or energy reported per request (10), ISO 14001/50001 (10).
 - Certifications only the host holds (`host_certifications`) count half.
 
 ## Phases
