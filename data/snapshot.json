@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "exchange_rates": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "base": "EUR",
     "rates": {
-      "USD": "1.0894",
-      "CHF": "0.9153"
+      "USD": "1.0907",
+      "CHF": "0.9193"
     },
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
@@ -14,7 +14,7 @@
       "id": "models.dev",
       "kind": "models.dev",
       "status": "ok",
-      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "fetched_at": "2026-12-01T23:21:39.098Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3204,7 +3204,7 @@
       "kind": "api",
       "provider": "greenpt",
       "status": "ok",
-      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "fetched_at": "2026-12-01T23:21:39.098Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3936,7 +3936,7 @@
       "kind": "api",
       "provider": "regolo",
       "status": "ok",
-      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "fetched_at": "2026-12-01T23:21:39.098Z",
       "records": [
         {
           "provider": "regolo",
@@ -4269,7 +4269,7 @@
       "kind": "api",
       "provider": "infomaniak",
       "status": "ok",
-      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "fetched_at": "2026-12-01T23:21:39.098Z",
       "records": [
         {
           "provider": "infomaniak",
@@ -4498,7 +4498,7 @@
       "kind": "api",
       "provider": "mistral",
       "status": "ok",
-      "fetched_at": "2026-12-01T13:47:20.191Z",
+      "fetched_at": "2026-12-01T23:21:39.098Z",
       "records": [
         {
           "provider": "mistral",
@@ -4551,18 +4551,6 @@
         {
           "provider": "mistral",
           "model": "deepseek-v4-1-flash-1017",
-          "source": "api",
-          "currency": "EUR",
-          "unit": "1M_tokens",
-          "prices": {},
-          "limits": {
-            "max_input_tokens": 1048576
-          },
-          "source_url": "https://api.mistral.ai/v1/models"
-        },
-        {
-          "provider": "mistral",
-          "model": "glm-5-2",
           "source": "api",
           "currency": "EUR",
           "unit": "1M_tokens",
@@ -5210,18 +5198,6 @@
         },
         {
           "provider": "mistral",
-          "model": "zai-glm-5-2",
-          "source": "api",
-          "currency": "EUR",
-          "unit": "1M_tokens",
-          "prices": {},
-          "limits": {
-            "max_input_tokens": 1048576
-          },
-          "source_url": "https://api.mistral.ai/v1/models"
-        },
-        {
-          "provider": "mistral",
           "model": "zai-glm-5-3",
           "source": "api",
           "currency": "EUR",
@@ -5261,10 +5237,10 @@
   ],
   "benchmark_sources": {
     "epoch": {
-      "fetched_at": "2026-12-01T13:47:20.191Z"
+      "fetched_at": "2026-12-01T23:21:39.098Z"
     },
     "lmarena": {
-      "fetched_at": "2026-12-01T13:47:20.191Z"
+      "fetched_at": "2026-12-01T23:21:39.098Z"
     }
   },
   "scores": {
