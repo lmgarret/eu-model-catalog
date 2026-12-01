@@ -144,6 +144,10 @@ export function factSections(f: ProviderFacts): FactSection[] {
         row("CO₂", "Per request or per 1M tokens, where published", s.co2, (v) => ({
           text: `${v.grams} g CO₂e per ${v.per === "request" ? "request" : "1M tokens"}`,
         }), steps),
+        row("Energy per request", "Energy use reported for each of your requests", s.energy_per_request, (v) => ({
+          text: v ? "Reported" : "Not reported",
+          tone: v ? "good" : undefined,
+        }), steps),
         row("Heat reuse", "Waste heat reused, e.g. for district heating", s.heat_reuse, (v) => ({
           text: v ? "Yes" : "No",
           tone: v ? "good" : undefined,

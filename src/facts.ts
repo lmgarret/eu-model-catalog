@@ -94,6 +94,8 @@ export const providerFactsSchema = z
         pue: claim(z.number().min(1)).optional(),
         co2: claim(z.object({ grams: z.number().nonnegative(), per: z.enum(["request", "1M_tokens"]) }).strict()).optional(),
         heat_reuse: claim(z.boolean()).optional(),
+        /** Energy use reported for each of your requests, e.g. in the API response or the dashboard. */
+        energy_per_request: claim(z.boolean()).optional(),
       })
       .strict()
       .default({}),
