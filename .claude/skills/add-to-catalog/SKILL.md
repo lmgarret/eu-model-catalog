@@ -34,6 +34,7 @@ Start from an up-to-date `main` (`git fetch && git log origin/main`), and check 
 
 - Primary sources only (the provider's site, docs, terms, DPA, sustainability pages), each fact with the exact URL it was read on. Delegating this to a research subagent works well: give it the schema and `providers/greenpt.yaml` as the model.
 - Never guess. Leave a fact out when no source states it, and say in `note` when a claim is the provider's own, company-wide rather than service-specific, or conflicts with another page (e.g. docs vs. terms).
+- Keep `certifications` to what the provider itself holds; its data center operator's go in `host_certifications`. List every company running inference hardware in `hosting`, with `us_cloud_act: true` for US companies even in EU regions. When the DPA takes a `privacy_setup` step, point `dpa.via` at it.
 - Spot-check the claims that drive scores (retention, training, regions, renewable share, PUE) yourself before committing.
 
 ## Verify

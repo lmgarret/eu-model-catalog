@@ -63,7 +63,10 @@ export const providerFactsSchema = z
         retention: improvable(z.object({ days: z.number().nonnegative() }).strict()).optional(),
         zero_data_retention: improvable(z.enum(ZDR)).optional(),
         training: improvable(z.enum(TRAINING)).optional(),
-        dpa: claim(z.object({ available: z.boolean(), subprocessors_url: z.url().optional() }).strict()).optional(),
+        /** `via`: the `privacy_setup` step that gets you the DPA, when it isn't already part of the terms. */
+        dpa: claim(z.object({ available: z.boolean(), subprocessors_url: z.url().optional() }).strict())
+          .extend({ via: z.string().optional() })
+          .optional(),
       })
       .strict()
       .default({}),
@@ -74,7 +77,12 @@ export const providerFactsSchema = z
         legal_entity: claim(z.object({ name: z.string(), country }).strict()).optional(),
         /** `us_cloud_act`: exposed to the US CLOUD Act through a US parent. */
         parent_company: claim(z.object({ name: z.string(), country, us_cloud_act: z.boolean() }).strict()).optional(),
+        /** Held by the provider itself. */
         certifications: claim(z.array(z.string())).optional(),
+        /** Held only by the companies hosting its inference, e.g. its data center operator. */
+        host_certifications: claim(z.array(z.string())).optional(),
+        /** Who runs the inference hardware: the provider itself or its hosting sub-processors. */
+        hosting: claim(z.array(z.object({ name: z.string(), country, us_cloud_act: z.boolean() }).strict()).min(1)).optional(),
       })
       .strict()
       .default({}),
@@ -120,6 +128,10 @@ export const providerFactsSchema = z
       ["privacy", "training", f.privacy.training?.best],
       ["jurisdiction", "regions", f.jurisdiction.regions?.best],
     ] as const;
+    const dpaVia = f.privacy.dpa?.via;
+    if (dpaVia && !steps.has(dpaVia)) {
+      ctx.addIssue({ code: "custom", path: ["privacy", "dpa", "via"], message: `no privacy_setup step "${dpaVia}"` });
+    }
     for (const [section, key, best] of bests) {
       if (best && !steps.has(best.via)) {
         ctx.addIssue({ code: "custom", path: [section, key, "best", "via"], message: `no privacy_setup step "${best.via}"` });

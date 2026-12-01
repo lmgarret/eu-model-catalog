@@ -118,8 +118,15 @@ export function factSections(f: ProviderFacts): FactSection[] {
           text: `${flag(v.country)} ${v.name}${v.us_cloud_act ? " · CLOUD Act exposure" : ""}`,
           tone: v.us_cloud_act ? "bad" : "good",
         }), steps),
-        row("Certifications", "ISO 27001, SOC 2, SecNumCloud, C5, HDS…", j.certifications, (v) => ({
+        row("Certifications", "Held by the provider: ISO 27001, SOC 2, SecNumCloud, C5, HDS…", j.certifications, (v) => ({
           text: v.length ? v.join(", ") : "None listed",
+        }), steps),
+        row("Host certifications", "Held only by the company hosting its inference", j.host_certifications, (v) => ({
+          text: v.length ? v.join(", ") : "None listed",
+        }), steps),
+        row("Hosting", "Who runs the inference hardware", j.hosting, (v) => ({
+          text: v.map((h) => `${flag(h.country)} ${h.name}${h.us_cloud_act ? " (US)" : ""}`).join(", "),
+          tone: v.some((h) => h.us_cloud_act) ? "warn" : "good",
         }), steps),
       ],
     },

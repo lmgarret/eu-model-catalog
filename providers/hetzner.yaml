@@ -17,14 +17,15 @@ privacy:
     checked: 2026-12-01
   training:
     value: never
-    note: Hetzner's own claim for prompts and responses, all customers. The AI Terms (sec. 4.1) still allow using input and output for security, troubleshooting and, for SaaS services, improving technical quality.
+    note: Hetzner's own claim for prompts and responses, all customers.
     source: https://docs.hetzner.com/ai/inference-api/data-protection/
     checked: 2026-12-01
   dpa:
     value: { available: true, subprocessors_url: https://www.hetzner.com/AV/subunternehmer.pdf }
-    note: Hetzner's standard Art. 28 GDPR DPA, concluded with a checkbox in the customer account; no individual DPAs. Its TOMs annex (v1.3, 1 Dec 2026) adds the Inference product. Subprocessor list is Hetzner-wide (Hetzner Finland Oy plus US and Singapore entities and colocation providers); no model vendors. Hetzner says requests are never sent to model developers.
+    note: Hetzner's standard Art. 28 GDPR DPA, concluded with a checkbox in the customer account; no individual DPAs. Hetzner's TOMs page lists Inference as "NA (Zero Data Retention)". Subprocessor list (annex v1.3) is Hetzner-wide (Hetzner Finland Oy plus US and Singapore entities and colocation providers); no model vendors. Hetzner says requests are never sent to model developers.
     source: https://docs.hetzner.com/general/general-terms-and-conditions/data-privacy-faq/
     checked: 2026-12-01
+    via: sign_dpa
 
 jurisdiction:
   regions:
@@ -36,7 +37,7 @@ jurisdiction:
     checked: 2026-12-01
   legal_entity:
     value: { name: Hetzner Online GmbH, country: DE }
-    note: Industriestr. 25, 91710 Gunzenhausen; Ansbach Registration Office HRB 6089. Terms governed by German law.
+    note: Industriestr. 25, 91710 Gunzenhausen; Ansbach Registration Office HRB 6089.
     source: https://www.hetzner.com/legal/legal-notice/
     checked: 2026-12-01
   parent_company:
@@ -45,15 +46,22 @@ jurisdiction:
     source: https://www.hetzner.com/legal/legal-notice/
     checked: 2026-12-01
   certifications:
-    value: [ISO27001]
-    note: ISO/IEC 27001:2022 by SOCOTEC for Hetzner Online GmbH and Hetzner Finland Oy, covering the Nuremberg, Falkenstein and Helsinki parks. Company-wide, not specific to the inference service.
+    value: [ISO27001, ISO14001, EMAS]
+    note: ISO/IEC 27001:2022 by SOCOTEC for Hetzner Online GmbH and Hetzner Finland Oy, covering the Nuremberg, Falkenstein and Helsinki parks. ISO 14001:2015 (valid to 2028-07-28, files.hetzner.com/docs/zertifikat_iso14001_de.pdf) and EMAS cover the German sites only. Company-wide, not specific to the inference service.
     source: https://www.hetzner.com/unternehmen/zertifizierung/
+    checked: 2026-12-01
+  hosting:
+    value:
+      - { name: Hetzner Online GmbH, country: DE, us_cloud_act: false }
+      - { name: Hetzner Finland Oy, country: FI, us_cloud_act: false }
+    note: Requests are processed only on Hetzner's own servers in the EU and never leave its infrastructure. Hetzner US LLC only serves the US locations.
+    source: https://docs.hetzner.com/ai/inference-api/data-protection/
     checked: 2026-12-01
 
 sustainability:
   renewable_energy:
     value: { share: 100, backing: certificates }
-    note: Hetzner-wide claim. German sites on renewable power since 2008, Finland since 2018; the page publishes 2025-2026 hydropower certificates (naturenergie, EPD Hydro). No PPA or own generation stated.
+    note: Hetzner-wide claim. German sites backed by guarantees of origin since 2008; Finland only said to run on renewable electricity since 2018, with an EPD Hydro certificate. The 100% figure in the sustainability FAQ covers Germany. No PPA or own generation stated.
     source: https://www.hetzner.com/unternehmen/nachhaltigkeit/
     checked: 2026-12-01
   pue:

@@ -5,7 +5,7 @@ import { Warnings } from "../src/warnings.js";
 import { isStale } from "../site/src/lib/facts.js";
 import { fromUsd, money, tokens } from "../site/src/lib/format.js";
 import { groupModels, toOffer } from "../site/src/lib/models.js";
-import { defaultWeights, score } from "../site/src/lib/scores.js";
+import { defaultWeights, isLimited, score } from "../site/src/lib/scores.js";
 import { loadFixtureInputs } from "./helpers.js";
 
 const claim = <T>(value: T) => ({ value, source: "https://example.com", checked: "2026-10-22" });
@@ -16,8 +16,9 @@ const facts = (patch: Partial<Record<string, unknown>> = {}): ProviderFacts =>
 describe("scores", () => {
   it("counts unknown facts as 0 and reports coverage", () => {
     const s = score("privacy", facts({ privacy: { training: claim("never") } }), defaultWeights())!;
-    expect(s.value).toBe(25);
-    expect(s.coverage).toBe(0.25);
+    expect(s.value).toBe(20);
+    expect(s.coverage).toBe(0.2);
+    expect(isLimited(s)).toBe(true);
   });
 
   it("gives full marks to a provider with every privacy fact at its best", () => {
@@ -32,9 +33,13 @@ describe("scores", () => {
         legal_entity: claim({ name: "X SA", country: "CH" }),
         parent_company: claim({ name: "X SA", country: "CH", us_cloud_act: false }),
         regions: claim([{ country: "CH" }]),
+        hosting: claim([{ name: "X SA", country: "CH", us_cloud_act: false }]),
+        certifications: claim(["ISO 27701"]),
       },
     });
-    expect(score("privacy", f, defaultWeights())).toMatchObject({ value: 100, coverage: 1 });
+    const s = score("privacy", f, defaultWeights())!;
+    expect(s).toMatchObject({ value: 100, coverage: 1 });
+    expect(isLimited(s)).toBe(false);
   });
 
   it("penalizes a US parent and certificate-only energy, and follows custom weights", () => {
@@ -43,8 +48,49 @@ describe("scores", () => {
       sustainability: { renewable_energy: claim({ share: 100, backing: "certificates" }) },
     });
     expect(score("privacy", f, defaultWeights())!.value).toBe(0);
-    expect(score("eco", f, defaultWeights())!.value).toBe(18); // 35 × 0.5 of 100
-    expect(score("eco", f, { ...defaultWeights(), renewable: 100, pue: 0, heat: 0, co2: 0, env_cert: 0 })!.value).toBe(50);
+    expect(score("eco", f, defaultWeights())!.value).toBe(21); // 35 × 0.6 of 100
+    expect(score("eco", f, { ...defaultWeights(), renewable: 100, pue: 0, heat: 0, co2: 0, env_cert: 0 })!.value).toBe(60);
+  });
+
+  const part = (kind: "privacy" | "eco", patch: Partial<Record<string, unknown>>, id: string) =>
+    score(kind, facts(patch), defaultWeights())!.parts.find((p) => p.criterion.id === id)?.rating?.value;
+
+  it("rates unstated energy backing below certificates", () => {
+    const renewable = (backing: string) =>
+      part("eco", { sustainability: { renewable_energy: claim({ share: 100, backing }) } }, "renewable")!;
+    expect(renewable("unknown")).toBeLessThan(renewable("certificates"));
+  });
+
+  it("rates CLOUD Act exposure from the parent and the hosting companies", () => {
+    const eu = { parent_company: claim({ name: "X SA", country: "FR", us_cloud_act: false }) };
+    const host = (us: boolean) => claim([{ name: "H", country: us ? "US" : "FR", us_cloud_act: us }]);
+    expect(part("privacy", { jurisdiction: { ...eu, hosting: host(false) } }, "cloud_act")).toBe(1);
+    expect(part("privacy", { jurisdiction: { ...eu, hosting: host(true) } }, "cloud_act")).toBe(0.3);
+    expect(part("privacy", { jurisdiction: eu }, "cloud_act")).toBe(0.5);
+  });
+
+  it("rates the DPA by how you get it", () => {
+    const step = (access: string, cost?: string) => ({
+      id: "dpa", title: "Get the DPA", how: "…", access, cost, source: "https://example.com", checked: "2026-10-22",
+    });
+    const dpa = (via?: string, list = true) => ({
+      ...claim({ available: true, ...(list && { subprocessors_url: "https://example.com/sub" }) }),
+      ...(via && { via }),
+    });
+    expect(part("privacy", { privacy: { dpa: dpa() } }, "dpa")).toBe(1);
+    expect(part("privacy", { privacy: { dpa: dpa(undefined, false) } }, "dpa")).toBe(0.8);
+    expect(part("privacy", { privacy: { dpa: dpa("dpa") }, privacy_setup: [step("self_serve")] }, "dpa")).toBe(1);
+    expect(part("privacy", { privacy: { dpa: dpa("dpa") }, privacy_setup: [step("on_request")] }, "dpa")).toBe(0.8);
+    expect(part("privacy", { privacy: { dpa: dpa("dpa") }, privacy_setup: [step("on_request", "EUR 500/month")] }, "dpa")).toBe(0.6);
+    expect(() => facts({ privacy: { dpa: dpa("nope") } })).toThrow();
+  });
+
+  it("gives half credit for certifications only the host holds", () => {
+    expect(part("eco", { jurisdiction: { certifications: claim(["ISO 14001"]) } }, "env_cert")).toBe(1);
+    expect(part("eco", { jurisdiction: { certifications: claim([]), host_certifications: claim(["ISO50001"]) } }, "env_cert")).toBe(0.5);
+    expect(part("privacy", { jurisdiction: { certifications: claim(["ISO27001"]) } }, "verified")).toBe(0.5);
+    expect(part("privacy", { jurisdiction: { host_certifications: claim(["ISO27001"]) } }, "verified")).toBe(0.25);
+    expect(part("privacy", { jurisdiction: { certifications: claim(["SOC2", "ISO27001"]) } }, "verified")).toBe(1);
   });
 
   it("has no score without facts", () => {

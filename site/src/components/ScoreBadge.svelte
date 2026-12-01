@@ -1,11 +1,11 @@
 <script lang="ts">
-  import type { Score } from "$lib/scores.js";
+  import { type Score, isLimited, scoreTitle } from "$lib/scores.js";
   import { cn } from "$lib/utils.js";
 
   let { score, label }: { score?: Score; label: string } = $props();
 
   const tone = $derived(
-    score === undefined
+    score === undefined || isLimited(score)
       ? "bg-muted text-muted-foreground"
       : score.value >= 70
         ? "bg-good/12 text-good"
@@ -17,7 +17,7 @@
 
 <span
   class={cn("inline-grid h-5.5 min-w-8.5 place-items-center rounded-md px-1.5 text-xs font-semibold tabular-nums", tone)}
-  title={score ? `${label} ${score.value}/100, ${Math.round(score.coverage * 100)}% of the weight known` : `${label}: no facts`}
+  title={scoreTitle(label, score)}
 >
   {score?.value ?? "–"}
 </span>
