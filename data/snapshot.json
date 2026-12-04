@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "exchange_rates": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "base": "EUR",
     "rates": {
-      "USD": "1.0856",
-      "CHF": "0.9223"
+      "USD": "1.0827",
+      "CHF": "0.9187"
     },
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
@@ -14,7 +14,7 @@
       "id": "models.dev",
       "kind": "models.dev",
       "status": "ok",
-      "fetched_at": "2026-12-03T04:29:08.449Z",
+      "fetched_at": "2026-12-04T05:40:44.106Z",
       "records": [
         {
           "provider": "greenpt",
@@ -2737,7 +2737,8 @@
             "tool_call": true,
             "structured_output": true,
             "input_modalities": [
-              "text"
+              "text",
+              "image"
             ],
             "output_modalities": [
               "text"
@@ -3236,7 +3237,7 @@
       "kind": "api",
       "provider": "greenpt",
       "status": "ok",
-      "fetched_at": "2026-12-03T04:29:08.449Z",
+      "fetched_at": "2026-12-04T05:40:44.106Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3968,7 +3969,7 @@
       "kind": "api",
       "provider": "regolo",
       "status": "ok",
-      "fetched_at": "2026-12-03T04:29:08.449Z",
+      "fetched_at": "2026-12-04T05:40:44.106Z",
       "records": [
         {
           "provider": "regolo",
@@ -4121,6 +4122,27 @@
           "input_only": false,
           "info": {
             "quantization": "fp8"
+          },
+          "source_url": "https://api.regolo.ai/model_group/info"
+        },
+        {
+          "provider": "regolo",
+          "model": "glm5.3",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "token",
+          "prices": {
+            "input": "0.0000023",
+            "output": "0.0000069"
+          },
+          "limits": {
+            "max_input_tokens": 750000,
+            "max_output_tokens": 96000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "info": {
+            "quantization": "nvfp4"
           },
           "source_url": "https://api.regolo.ai/model_group/info"
         },
@@ -4301,7 +4323,7 @@
       "kind": "api",
       "provider": "infomaniak",
       "status": "ok",
-      "fetched_at": "2026-12-03T04:29:08.449Z",
+      "fetched_at": "2026-12-04T05:40:44.106Z",
       "records": [
         {
           "provider": "infomaniak",
@@ -4530,7 +4552,7 @@
       "kind": "api",
       "provider": "mistral",
       "status": "ok",
-      "fetched_at": "2026-12-03T04:29:08.449Z",
+      "fetched_at": "2026-12-04T05:40:44.106Z",
       "records": [
         {
           "provider": "mistral",
@@ -5293,10 +5315,10 @@
   ],
   "benchmark_sources": {
     "epoch": {
-      "fetched_at": "2026-12-03T04:29:08.449Z"
+      "fetched_at": "2026-12-04T05:40:44.106Z"
     },
     "lmarena": {
-      "fetched_at": "2026-12-03T04:29:08.449Z"
+      "fetched_at": "2026-12-04T05:40:44.106Z"
     }
   },
   "scores": {
