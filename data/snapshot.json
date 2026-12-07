@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "exchange_rates": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "base": "EUR",
     "rates": {
-      "USD": "1.0801",
-      "CHF": "0.9223"
+      "USD": "1.0865",
+      "CHF": "0.9259"
     },
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
@@ -14,7 +14,7 @@
       "id": "models.dev",
       "kind": "models.dev",
       "status": "ok",
-      "fetched_at": "2026-12-05T13:56:17.446Z",
+      "fetched_at": "2026-12-07T16:32:45.023Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3237,7 +3237,7 @@
       "kind": "api",
       "provider": "greenpt",
       "status": "ok",
-      "fetched_at": "2026-12-05T13:56:17.446Z",
+      "fetched_at": "2026-12-07T16:32:45.023Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3969,7 +3969,7 @@
       "kind": "api",
       "provider": "regolo",
       "status": "ok",
-      "fetched_at": "2026-12-05T13:56:17.446Z",
+      "fetched_at": "2026-12-07T16:32:45.023Z",
       "records": [
         {
           "provider": "regolo",
@@ -4323,7 +4323,7 @@
       "kind": "api",
       "provider": "infomaniak",
       "status": "ok",
-      "fetched_at": "2026-12-05T13:56:17.446Z",
+      "fetched_at": "2026-12-07T16:32:45.023Z",
       "records": [
         {
           "provider": "infomaniak",
@@ -4552,7 +4552,7 @@
       "kind": "api",
       "provider": "mistral",
       "status": "ok",
-      "fetched_at": "2026-12-05T13:56:17.446Z",
+      "fetched_at": "2026-12-07T16:32:45.023Z",
       "records": [
         {
           "provider": "mistral",
@@ -5315,10 +5315,10 @@
   ],
   "benchmark_sources": {
     "epoch": {
-      "fetched_at": "2026-12-05T13:56:17.446Z"
+      "fetched_at": "2026-12-07T16:32:45.023Z"
     },
     "lmarena": {
-      "fetched_at": "2026-12-05T13:56:17.446Z"
+      "fetched_at": "2026-12-07T16:32:45.023Z"
     }
   },
   "scores": {
