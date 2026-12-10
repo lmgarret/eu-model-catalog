@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "exchange_rates": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "base": "EUR",
     "rates": {
-      "USD": "1.0880",
-      "CHF": "0.9303"
+      "USD": "1.0855",
+      "CHF": "0.9324"
     },
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
@@ -14,7 +14,7 @@
       "id": "models.dev",
       "kind": "models.dev",
       "status": "ok",
-      "fetched_at": "2026-12-09T18:36:16.165Z",
+      "fetched_at": "2026-12-10T20:27:29.836Z",
       "records": [
         {
           "provider": "greenpt",
@@ -279,7 +279,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -313,7 +313,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -347,7 +347,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -381,7 +381,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -415,7 +415,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -449,7 +449,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -483,7 +483,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -517,7 +517,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -551,7 +551,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -585,7 +585,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -2944,7 +2944,7 @@
             "family": "glm",
             "canonical_id": "zhipuai/glm-5.2",
             "open_weights": true,
-            "release_date": "2026-06-13",
+            "release_date": "2026-06-16",
             "reasoning": true,
             "tool_call": true,
             "structured_output": true,
@@ -3259,7 +3259,7 @@
       "kind": "api",
       "provider": "greenpt",
       "status": "ok",
-      "fetched_at": "2026-12-09T18:36:16.165Z",
+      "fetched_at": "2026-12-10T20:27:29.836Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3991,7 +3991,7 @@
       "kind": "api",
       "provider": "regolo",
       "status": "ok",
-      "fetched_at": "2026-12-09T18:36:16.165Z",
+      "fetched_at": "2026-12-10T20:27:29.836Z",
       "records": [
         {
           "provider": "regolo",
@@ -4345,7 +4345,7 @@
       "kind": "api",
       "provider": "infomaniak",
       "status": "ok",
-      "fetched_at": "2026-12-09T18:36:16.165Z",
+      "fetched_at": "2026-12-10T20:27:29.836Z",
       "records": [
         {
           "provider": "infomaniak",
@@ -4574,7 +4574,7 @@
       "kind": "api",
       "provider": "mistral",
       "status": "ok",
-      "fetched_at": "2026-12-09T18:36:16.165Z",
+      "fetched_at": "2026-12-10T20:27:29.836Z",
       "records": [
         {
           "provider": "mistral",
@@ -5344,10 +5344,10 @@
   ],
   "benchmark_sources": {
     "epoch": {
-      "fetched_at": "2026-12-09T18:36:16.165Z"
+      "fetched_at": "2026-12-10T20:27:29.836Z"
     },
     "lmarena": {
-      "fetched_at": "2026-12-09T18:36:16.165Z"
+      "fetched_at": "2026-12-10T20:27:29.836Z"
     }
   },
   "scores": {
