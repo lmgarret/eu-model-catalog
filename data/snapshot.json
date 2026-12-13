@@ -14,7 +14,7 @@
       "id": "models.dev",
       "kind": "models.dev",
       "status": "ok",
-      "fetched_at": "2026-12-12T20:18:45.099Z",
+      "fetched_at": "2026-12-13T19:39:36.954Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3258,7 +3258,7 @@
       "kind": "api",
       "provider": "greenpt",
       "status": "ok",
-      "fetched_at": "2026-12-12T20:18:45.099Z",
+      "fetched_at": "2026-12-13T19:39:36.954Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3833,7 +3833,7 @@
             "input": "0.12"
           },
           "limits": {
-            "max_input_tokens": 32768
+            "max_input_tokens": 16384
           },
           "mode": "chat",
           "input_only": true,
@@ -3990,7 +3990,7 @@
       "kind": "api",
       "provider": "regolo",
       "status": "ok",
-      "fetched_at": "2026-12-12T20:18:45.099Z",
+      "fetched_at": "2026-12-13T19:39:36.954Z",
       "records": [
         {
           "provider": "regolo",
@@ -4344,7 +4344,7 @@
       "kind": "api",
       "provider": "infomaniak",
       "status": "ok",
-      "fetched_at": "2026-12-12T20:18:45.099Z",
+      "fetched_at": "2026-12-13T19:39:36.954Z",
       "records": [
         {
           "provider": "infomaniak",
@@ -4573,7 +4573,7 @@
       "kind": "api",
       "provider": "mistral",
       "status": "ok",
-      "fetched_at": "2026-12-12T20:18:45.099Z",
+      "fetched_at": "2026-12-13T19:39:36.954Z",
       "records": [
         {
           "provider": "mistral",
@@ -5343,10 +5343,10 @@
   ],
   "benchmark_sources": {
     "epoch": {
-      "fetched_at": "2026-12-12T20:18:45.099Z"
+      "fetched_at": "2026-12-13T19:39:36.954Z"
     },
     "lmarena": {
-      "fetched_at": "2026-12-12T20:18:45.099Z"
+      "fetched_at": "2026-12-13T19:39:36.954Z"
     }
   },
   "scores": {
