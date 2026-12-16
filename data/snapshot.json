@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "exchange_rates": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "base": "EUR",
     "rates": {
-      "USD": "1.0733",
-      "CHF": "0.9321"
+      "USD": "1.0704",
+      "CHF": "0.9326"
     },
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
@@ -14,7 +14,7 @@
       "id": "models.dev",
       "kind": "models.dev",
       "status": "ok",
-      "fetched_at": "2026-12-16T00:51:42.264Z",
+      "fetched_at": "2026-12-16T15:43:59.465Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3260,7 +3260,7 @@
       "kind": "api",
       "provider": "greenpt",
       "status": "ok",
-      "fetched_at": "2026-12-16T00:51:42.264Z",
+      "fetched_at": "2026-12-16T15:43:59.465Z",
       "records": [
         {
           "provider": "greenpt",
@@ -3335,6 +3335,24 @@
         {
           "provider": "greenpt",
           "model": "deepseek-v4.1-flash-1214",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.34",
+            "cached_input": "0.07",
+            "output": "1.34"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4.1-flash-1214-honey",
           "source": "api",
           "currency": "EUR",
           "unit": "1M_tokens",
@@ -3586,6 +3604,42 @@
         },
         {
           "provider": "greenpt",
+          "model": "glm-5.3-flash-honey",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.11",
+            "cached_input": "0.022",
+            "output": "0.44"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
+          "model": "glm-5.3-honey",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "1.1",
+            "cached_input": "0.275",
+            "output": "4.4"
+          },
+          "limits": {
+            "max_input_tokens": 1000000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
           "model": "gpt-oss-120b",
           "source": "api",
           "currency": "EUR",
@@ -3827,6 +3881,25 @@
         },
         {
           "provider": "greenpt",
+          "model": "kimi-k3.1-pro-honey",
+          "source": "api",
+          "currency": "EUR",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "2.16",
+            "cached_input": "0.24",
+            "output": "10.8"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 64000
+          },
+          "mode": "chat",
+          "input_only": false,
+          "source_url": "https://api.greenpt.ai/v1/pricing"
+        },
+        {
+          "provider": "greenpt",
           "model": "llama-3.3-70b-instruct",
           "source": "api",
           "currency": "EUR",
@@ -4010,7 +4083,7 @@
       "kind": "api",
       "provider": "regolo",
       "status": "ok",
-      "fetched_at": "2026-12-16T00:51:42.264Z",
+      "fetched_at": "2026-12-16T15:43:59.465Z",
       "records": [
         {
           "provider": "regolo",
@@ -4364,7 +4437,7 @@
       "kind": "api",
       "provider": "infomaniak",
       "status": "ok",
-      "fetched_at": "2026-12-16T00:51:42.264Z",
+      "fetched_at": "2026-12-16T15:43:59.465Z",
       "records": [
         {
           "provider": "infomaniak",
@@ -4593,7 +4666,7 @@
       "kind": "api",
       "provider": "mistral",
       "status": "ok",
-      "fetched_at": "2026-12-16T00:51:42.264Z",
+      "fetched_at": "2026-12-16T15:43:59.465Z",
       "records": [
         {
           "provider": "mistral",
@@ -5363,10 +5436,10 @@
   ],
   "benchmark_sources": {
     "epoch": {
-      "fetched_at": "2026-12-16T00:51:42.264Z"
+      "fetched_at": "2026-12-16T15:43:59.465Z"
     },
     "lmarena": {
-      "fetched_at": "2026-12-16T00:51:42.264Z"
+      "fetched_at": "2026-12-16T15:43:59.465Z"
     }
   },
   "scores": {
@@ -5382,13 +5455,13 @@
         "name": "Qwen3-235B-A22B-Instruct (Jul 2025)"
       },
       "coding": {
-        "value": 1472.1,
-        "percentile": 69,
+        "value": 1472,
+        "percentile": 68,
         "ci": [
           1467.5,
-          1476.6
+          1476.5
         ],
-        "votes": 21604,
+        "votes": 21577,
         "source": "lmarena",
         "name": "Qwen3-235B-A22B-Instruct (2507)"
       }
@@ -5407,13 +5480,13 @@
     },
     "alibaba/qwen3.5-122b-a10b": {
       "coding": {
-        "value": 1458.5,
-        "percentile": 64,
+        "value": 1458.1,
+        "percentile": 63,
         "ci": [
-          1451.4,
-          1465.7
+          1451,
+          1465.2
         ],
-        "votes": 8086,
+        "votes": 8067,
         "source": "lmarena",
         "name": "Qwen3.5-122B-A10B"
       }
@@ -5436,13 +5509,13 @@
         "name": "Qwen3.5 397B-A17B"
       },
       "coding": {
-        "value": 1490.6,
+        "value": 1490.5,
         "percentile": 76,
         "ci": [
-          1485.9,
-          1495.3
+          1485.8,
+          1495.2
         ],
-        "votes": 27410,
+        "votes": 27288,
         "source": "lmarena",
         "name": "Qwen3.5-397B-A17B"
       }
@@ -5477,13 +5550,13 @@
         "name": "Qwen 3.8 27B"
       },
       "coding": {
-        "value": 1497.7,
+        "value": 1498.9,
         "percentile": 78,
         "ci": [
-          1490.8,
-          1504.7
+          1492.1,
+          1505.7
         ],
-        "votes": 9898,
+        "votes": 10712,
         "source": "lmarena",
         "name": "Qwen3.8-27B"
       }
@@ -5522,17 +5595,6 @@
         "percentile": 55,
         "source": "epoch",
         "name": "DeepSeek V4.1 Flash"
-      },
-      "coding": {
-        "value": 1525,
-        "percentile": 93,
-        "ci": [
-          1514.9,
-          1535.1
-        ],
-        "votes": 3693,
-        "source": "lmarena",
-        "name": "DeepSeek-V4.1-Flash-20260910 (Max)"
       }
     },
     "google/gemma-3-27b-it": {
@@ -5548,12 +5610,12 @@
       },
       "coding": {
         "value": 1357.8,
-        "percentile": 36,
+        "percentile": 35,
         "ci": [
-          1350.8,
-          1364.7
+          1350.9,
+          1364.8
         ],
-        "votes": 8006,
+        "votes": 8001,
         "source": "lmarena",
         "name": "Gemma 3 27B IT"
       }
@@ -5570,13 +5632,13 @@
         "name": "Gemma 4 26B A4B"
       },
       "coding": {
-        "value": 1482.8,
-        "percentile": 73,
+        "value": 1483.3,
+        "percentile": 72,
         "ci": [
-          1468,
-          1497.6
+          1468.5,
+          1498.1
         ],
-        "votes": 1437,
+        "votes": 1438,
         "source": "lmarena",
         "name": "Gemma 4 26B A4B"
       }
@@ -5593,13 +5655,13 @@
         "name": "Gemma 4 31B IT"
       },
       "coding": {
-        "value": 1502.4,
-        "percentile": 81,
+        "value": 1502.3,
+        "percentile": 80,
         "ci": [
           1487.2,
           1517.5
         ],
-        "votes": 1407,
+        "votes": 1406,
         "source": "lmarena",
         "name": "Gemma 4 31B"
       }
@@ -5616,10 +5678,10 @@
         "name": "Llama 3.3 70B"
       },
       "coding": {
-        "value": 1345.8,
+        "value": 1345.7,
         "percentile": 32,
         "ci": [
-          1339.2,
+          1339.1,
           1352.3
         ],
         "votes": 8730,
@@ -5633,9 +5695,9 @@
         "percentile": 59,
         "ci": [
           1439.9,
-          1452.8
+          1452.7
         ],
-        "votes": 11225,
+        "votes": 11193,
         "source": "lmarena",
         "name": "MiniMax-M2.5"
       }
@@ -5652,13 +5714,13 @@
         "name": "MiniMax-M3"
       },
       "coding": {
-        "value": 1491.3,
+        "value": 1490.2,
         "percentile": 76,
         "ci": [
-          1485.9,
-          1496.6
+          1484.9,
+          1495.4
         ],
-        "votes": 21489,
+        "votes": 22729,
         "source": "lmarena",
         "name": "MiniMax-M3"
       }
@@ -5675,37 +5737,37 @@
         "name": "Mistral Large 4"
       },
       "coding": {
-        "value": 1486.9,
+        "value": 1488.7,
         "percentile": 74,
         "ci": [
-          1474,
-          1499.7
+          1477.8,
+          1499.6
         ],
-        "votes": 2529,
+        "votes": 3885,
         "source": "lmarena",
         "name": "Mistral Large 4"
       }
     },
     "mistral/mistral-large-2512": {
       "coding": {
-        "value": 1471.1,
+        "value": 1470.9,
         "percentile": 68,
         "ci": [
-          1466.5,
-          1475.8
+          1466.2,
+          1475.6
         ],
-        "votes": 22203,
+        "votes": 22101,
         "source": "lmarena",
         "name": "Mistral Large 3"
       }
     },
     "mistral/mistral-large-2411": {
       "coding": {
-        "value": 1345.7,
+        "value": 1345.6,
         "percentile": 32,
         "ci": [
-          1336.8,
-          1354.6
+          1336.7,
+          1354.5
         ],
         "votes": 4212,
         "source": "lmarena",
@@ -5724,26 +5786,26 @@
         "name": "Mistral Medium 3.5"
       },
       "coding": {
-        "value": 1478.1,
-        "percentile": 71,
+        "value": 1478.7,
+        "percentile": 70,
         "ci": [
-          1467.2,
-          1489
+          1467.8,
+          1489.6
         ],
-        "votes": 3236,
+        "votes": 3226,
         "source": "lmarena",
         "name": "Mistral Medium 3.5"
       }
     },
     "mistral/mistral-medium-2508": {
       "coding": {
-        "value": 1453.6,
-        "percentile": 62,
+        "value": 1453.4,
+        "percentile": 61,
         "ci": [
-          1449,
-          1458.2
+          1448.8,
+          1457.9
         ],
-        "votes": 21388,
+        "votes": 21367,
         "source": "lmarena",
         "name": "Mistral Medium 3.1 (2508)"
       }
@@ -5760,13 +5822,13 @@
         "name": "Mistral Medium 3"
       },
       "coding": {
-        "value": 1432.5,
+        "value": 1432.1,
         "percentile": 54,
         "ci": [
-          1424.4,
-          1440.5
+          1424.1,
+          1440.2
         ],
-        "votes": 5836,
+        "votes": 5834,
         "source": "lmarena",
         "name": "Mistral Medium 3 (2505)"
       }
@@ -5774,12 +5836,12 @@
     "mistral/mistral-small-2506": {
       "coding": {
         "value": 1411.9,
-        "percentile": 50,
+        "percentile": 49,
         "ci": [
           1401.9,
-          1422
+          1421.9
         ],
-        "votes": 3328,
+        "votes": 3329,
         "source": "lmarena",
         "name": "Mistral Small 3.2 (2506)"
       }
@@ -5814,13 +5876,13 @@
         "name": "Kimi K2.6"
       },
       "coding": {
-        "value": 1516.1,
-        "percentile": 89,
+        "value": 1516.4,
+        "percentile": 88,
         "ci": [
-          1509.2,
-          1523
+          1509.6,
+          1523.3
         ],
-        "votes": 10933,
+        "votes": 10920,
         "source": "lmarena",
         "name": "Kimi K2.6"
       }
@@ -5861,24 +5923,24 @@
         "name": "Kimi K3"
       },
       "coding": {
-        "value": 1537.3,
+        "value": 1537.1,
         "percentile": 96,
         "ci": [
           1530.8,
-          1543.9
+          1543.4
         ],
-        "votes": 11065,
+        "votes": 12104,
         "source": "lmarena",
         "name": "Kimi K3 (Max)"
       }
     },
     "nvidia/nemotron-3-nano-30b-a3b": {
       "coding": {
-        "value": 1361.4,
+        "value": 1361.2,
         "percentile": 37,
         "ci": [
-          1351.2,
-          1371.7
+          1351,
+          1371.5
         ],
         "votes": 3314,
         "source": "lmarena",
@@ -5897,13 +5959,13 @@
         "name": "gpt-oss-120b"
       },
       "coding": {
-        "value": 1389.3,
-        "percentile": 45,
+        "value": 1389.4,
+        "percentile": 44,
         "ci": [
-          1381.6,
-          1397
+          1381.7,
+          1397.1
         ],
-        "votes": 6387,
+        "votes": 6381,
         "source": "lmarena",
         "name": "gpt-oss-120b"
       }
@@ -5920,13 +5982,13 @@
         "name": "gpt-oss-20b"
       },
       "coding": {
-        "value": 1368.1,
-        "percentile": 39,
+        "value": 1367.9,
+        "percentile": 38,
         "ci": [
-          1355.1,
-          1381.2
+          1354.8,
+          1380.9
         ],
-        "votes": 2111,
+        "votes": 2110,
         "source": "lmarena",
         "name": "gpt-oss-20b"
       }
@@ -5949,13 +6011,13 @@
         "name": "GLM-5.1"
       },
       "coding": {
-        "value": 1512.1,
+        "value": 1512.4,
         "percentile": 86,
         "ci": [
-          1506.7,
-          1517.5
+          1507,
+          1517.8
         ],
-        "votes": 17988,
+        "votes": 17914,
         "source": "lmarena",
         "name": "GLM-5.1"
       }
@@ -5978,13 +6040,13 @@
         "name": "GLM-5.2"
       },
       "coding": {
-        "value": 1515.5,
-        "percentile": 88,
+        "value": 1515.2,
+        "percentile": 87,
         "ci": [
-          1509.5,
-          1521.6
+          1509.2,
+          1521.3
         ],
-        "votes": 14291,
+        "votes": 14202,
         "source": "lmarena",
         "name": "GLM-5.2 (Max)"
       }
@@ -6007,13 +6069,13 @@
         "name": "GLM-5.3"
       },
       "coding": {
-        "value": 1522.9,
-        "percentile": 92,
+        "value": 1522.6,
+        "percentile": 91,
         "ci": [
-          1515.4,
-          1530.3
+          1515.5,
+          1529.8
         ],
-        "votes": 8144,
+        "votes": 9251,
         "source": "lmarena",
         "name": "GLM-5.3 (Max)"
       }
@@ -6036,13 +6098,13 @@
         "name": "GLM-5.3-Flash"
       },
       "coding": {
-        "value": 1527,
-        "percentile": 93,
+        "value": 1527.3,
+        "percentile": 92,
         "ci": [
-          1520.6,
-          1533.3
+          1521.3,
+          1533.4
         ],
-        "votes": 14221,
+        "votes": 16433,
         "source": "lmarena",
         "name": "GLM-5.3-Flash"
       }
@@ -6115,7 +6177,7 @@
         {
           "family": "Claude Opus",
           "name": "Claude Opus 5.5 (High)",
-          "value": 1547.1
+          "value": 1542.7
         },
         {
           "family": "Claude Sonnet",
@@ -6125,47 +6187,47 @@
         {
           "family": "Claude Haiku",
           "name": "Claude Haiku 5.5 (High)",
-          "value": 1487.7
+          "value": 1489.3
         },
         {
           "family": "Claude Fable",
           "name": "Claude Fable 5.2 (Max)",
-          "value": 1525.4
+          "value": 1532.7
         },
         {
           "family": "GPT Astra",
-          "name": "GPT-6.2 Astra (Max)",
-          "value": 1516.3
+          "name": "GPT-6.3 Astra (Max)",
+          "value": 1581.3
         },
         {
           "family": "GPT Sol",
           "name": "GPT-6.2 Sol (Max)",
-          "value": 1513.9
+          "value": 1517.5
         },
         {
           "family": "GPT Terra",
           "name": "GPT-6.1 Terra (Max)",
-          "value": 1540.6
+          "value": 1536.4
         },
         {
           "family": "GPT Luna",
           "name": "GPT-6 Luna (Max)",
-          "value": 1504
+          "value": 1499.2
         },
         {
           "family": "Gemini Argon",
           "name": "Gemini 4 Argon (High)",
-          "value": 1553.6
+          "value": 1557.3
         },
         {
           "family": "Gemini Flash",
           "name": "Gemini 3.8 Flash (High)",
-          "value": 1529.9
+          "value": 1530.2
         },
         {
           "family": "Best open weights",
           "name": "MiMo-V2.6-Pro",
-          "value": 1539.4
+          "value": 1538.6
         }
       ]
     },
