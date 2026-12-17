@@ -14,7 +14,7 @@
       "id": "models.dev",
       "kind": "models.dev",
       "status": "ok",
-      "fetched_at": "2026-12-16T15:43:59.465Z",
+      "fetched_at": "2026-12-17T11:21:55.085Z",
       "records": [
         {
           "provider": "greenpt",
@@ -113,6 +113,42 @@
             "reasoning": true,
             "tool_call": true,
             "structured_output": false,
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "source_url": "https://models.dev/?search=greenpt"
+        },
+        {
+          "provider": "greenpt",
+          "model": "deepseek-v4.1-flash-1214",
+          "source": "models.dev",
+          "currency": "USD",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.364922",
+            "cached_input": "0.075131",
+            "output": "1.438222"
+          },
+          "limits": {
+            "max_input_tokens": 1000000,
+            "max_output_tokens": 262144
+          },
+          "mode": "chat",
+          "info": {
+            "name": "DeepSeek V4.1 Flash 1214",
+            "family": "deepseek-flash",
+            "canonical_id": "deepseek/deepseek-v4.1-flash-1214",
+            "open_weights": true,
+            "knowledge_cutoff": "2025-05",
+            "release_date": "2026-12-14",
+            "reasoning": true,
+            "tool_call": true,
+            "structured_output": true,
             "input_modalities": [
               "text",
               "image"
@@ -3260,7 +3296,7 @@
       "kind": "api",
       "provider": "greenpt",
       "status": "ok",
-      "fetched_at": "2026-12-16T15:43:59.465Z",
+      "fetched_at": "2026-12-17T11:21:55.085Z",
       "records": [
         {
           "provider": "greenpt",
@@ -4083,7 +4119,7 @@
       "kind": "api",
       "provider": "regolo",
       "status": "ok",
-      "fetched_at": "2026-12-16T15:43:59.465Z",
+      "fetched_at": "2026-12-17T11:21:55.085Z",
       "records": [
         {
           "provider": "regolo",
@@ -4437,7 +4473,7 @@
       "kind": "api",
       "provider": "infomaniak",
       "status": "ok",
-      "fetched_at": "2026-12-16T15:43:59.465Z",
+      "fetched_at": "2026-12-17T11:21:55.085Z",
       "records": [
         {
           "provider": "infomaniak",
@@ -4658,6 +4694,22 @@
           "limits": {},
           "mode": "audio_transcription",
           "source_url": "https://api.infomaniak.com/1/ai/models"
+        },
+        {
+          "provider": "infomaniak",
+          "model": "zai-org/GLM-5.3-Flash",
+          "source": "api",
+          "currency": "CHF",
+          "unit": "1M_tokens",
+          "prices": {
+            "input": "0.1",
+            "output": "0.4"
+          },
+          "limits": {
+            "max_input_tokens": 400000
+          },
+          "mode": "chat",
+          "source_url": "https://api.infomaniak.com/1/ai/models"
         }
       ]
     },
@@ -4666,7 +4718,7 @@
       "kind": "api",
       "provider": "mistral",
       "status": "ok",
-      "fetched_at": "2026-12-16T15:43:59.465Z",
+      "fetched_at": "2026-12-17T11:21:55.085Z",
       "records": [
         {
           "provider": "mistral",
@@ -5436,20 +5488,20 @@
   ],
   "benchmark_sources": {
     "epoch": {
-      "fetched_at": "2026-12-16T15:43:59.465Z"
+      "fetched_at": "2026-12-17T11:21:55.085Z"
     },
     "lmarena": {
-      "fetched_at": "2026-12-16T15:43:59.465Z"
+      "fetched_at": "2026-12-17T11:21:55.085Z"
     }
   },
   "scores": {
     "alibaba/qwen3-235b-a22b-instruct-2507": {
       "capabilities": {
-        "value": 138,
+        "value": 138.05,
         "percentile": 46,
         "ci": [
-          135.57,
-          140.27
+          135.8,
+          140.18
         ],
         "source": "epoch",
         "name": "Qwen3-235B-A22B-Instruct (Jul 2025)"
@@ -5468,11 +5520,11 @@
     },
     "alibaba/qwen3.5-9b": {
       "capabilities": {
-        "value": 139.64,
+        "value": 139.63,
         "percentile": 48,
         "ci": [
-          137.49,
-          141.78
+          137.47,
+          141.7
         ],
         "source": "epoch",
         "name": "Qwen3.5-9B"
@@ -5496,8 +5548,8 @@
         "value": 147.89,
         "percentile": 66,
         "ci": [
-          145.85,
-          149.97
+          145.89,
+          149.96
         ],
         "source": "epoch",
         "name": "Qwen3.5 397B-A17B"
@@ -5522,11 +5574,11 @@
     },
     "alibaba/qwen3.6-35b-a3b": {
       "capabilities": {
-        "value": 144.22,
+        "value": 144.23,
         "percentile": 57,
         "ci": [
-          142.38,
-          146.02
+          142.42,
+          146.01
         ],
         "source": "epoch",
         "name": "Qwen 3.6 35B-A3B"
@@ -5540,11 +5592,11 @@
     },
     "alibaba/qwen3.8-27b": {
       "capabilities": {
-        "value": 151.31,
-        "percentile": 72,
+        "value": 151.49,
+        "percentile": 73,
         "ci": [
-          149.62,
-          153.12
+          149.84,
+          153.21
         ],
         "source": "epoch",
         "name": "Qwen 3.8 27B"
@@ -5563,11 +5615,11 @@
     },
     "deepseek/deepseek-v4-flash-0731": {
       "capabilities": {
-        "value": 154.31,
+        "value": 154.32,
         "percentile": 77,
         "ci": [
-          152.54,
-          156.25
+          152.56,
+          156.22
         ],
         "source": "epoch",
         "name": "DeepSeek V4 Flash 0731"
@@ -5581,18 +5633,18 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "capabilities": {
-        "value": 156.84,
+        "value": 156.82,
         "percentile": 84,
         "ci": [
-          155.01,
-          158.79
+          155.03,
+          158.77
         ],
         "source": "epoch",
         "name": "DeepSeek V4.1 Flash"
       },
       "math": {
         "value": 0.7091,
-        "percentile": 55,
+        "percentile": 56,
         "source": "epoch",
         "name": "DeepSeek V4.1 Flash"
       }
@@ -5602,8 +5654,8 @@
         "value": 127.76,
         "percentile": 34,
         "ci": [
-          124.87,
-          130.39
+          124.8,
+          130.42
         ],
         "source": "epoch",
         "name": "Gemma 3 27B"
@@ -5622,11 +5674,11 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "capabilities": {
-        "value": 141.78,
+        "value": 141.77,
         "percentile": 53,
         "ci": [
-          139.6,
-          144.06
+          139.53,
+          144.03
         ],
         "source": "epoch",
         "name": "Gemma 4 26B A4B"
@@ -5645,12 +5697,18 @@
     },
     "google/gemma-4-31b-it": {
       "capabilities": {
-        "value": 145.48,
-        "percentile": 60,
+        "value": 146.47,
+        "percentile": 62,
         "ci": [
-          143.54,
-          147.41
+          144.74,
+          148.24
         ],
+        "source": "epoch",
+        "name": "Gemma 4 31B IT"
+      },
+      "math": {
+        "value": 0.4211,
+        "percentile": 27,
         "source": "epoch",
         "name": "Gemma 4 31B IT"
       },
@@ -5671,8 +5729,8 @@
         "value": 126.27,
         "percentile": 32,
         "ci": [
-          123.33,
-          128.9
+          123.38,
+          128.82
         ],
         "source": "epoch",
         "name": "Llama 3.3 70B"
@@ -5704,11 +5762,11 @@
     },
     "minimax/minimax-m3": {
       "capabilities": {
-        "value": 148.83,
-        "percentile": 67,
+        "value": 148.82,
+        "percentile": 68,
         "ci": [
-          146.86,
-          150.79
+          146.84,
+          150.81
         ],
         "source": "epoch",
         "name": "MiniMax-M3"
@@ -5727,11 +5785,11 @@
     },
     "mistral/mistral-large-4": {
       "capabilities": {
-        "value": 154.9,
+        "value": 154.91,
         "percentile": 79,
         "ci": [
-          152.6,
-          157.29
+          152.47,
+          157.39
         ],
         "source": "epoch",
         "name": "Mistral Large 4"
@@ -5776,11 +5834,11 @@
     },
     "mistral/mistral-medium-2604": {
       "capabilities": {
-        "value": 140.23,
-        "percentile": 49,
+        "value": 140.27,
+        "percentile": 48,
         "ci": [
-          137.38,
-          142.91
+          137.37,
+          142.98
         ],
         "source": "epoch",
         "name": "Mistral Medium 3.5"
@@ -5812,11 +5870,11 @@
     },
     "mistral/mistral-medium-2505": {
       "capabilities": {
-        "value": 132.92,
+        "value": 132.91,
         "percentile": 39,
         "ci": [
-          130.53,
-          135.17
+          130.36,
+          135.23
         ],
         "source": "epoch",
         "name": "Mistral Medium 3"
@@ -5848,11 +5906,11 @@
     },
     "mistral/open-mistral-nemo-2407": {
       "capabilities": {
-        "value": 114.05,
+        "value": 113.98,
         "percentile": 22,
         "ci": [
-          109.29,
-          118.3
+          108.97,
+          118.37
         ],
         "source": "epoch",
         "name": "Mistral NeMo"
@@ -5860,11 +5918,11 @@
     },
     "moonshotai/kimi-k2.6": {
       "capabilities": {
-        "value": 151.84,
+        "value": 151.85,
         "percentile": 74,
         "ci": [
-          150.16,
-          153.56
+          150.19,
+          153.59
         ],
         "source": "epoch",
         "name": "Kimi K2.6"
@@ -5890,10 +5948,10 @@
     "moonshotai/kimi-k2.7-code": {
       "capabilities": {
         "value": 151.18,
-        "percentile": 71,
+        "percentile": 72,
         "ci": [
           149.26,
-          153.19
+          153.21
         ],
         "source": "epoch",
         "name": "Kimi K2.7 Code"
@@ -5907,11 +5965,11 @@
     },
     "moonshotai/kimi-k3": {
       "capabilities": {
-        "value": 158.35,
+        "value": 158.38,
         "percentile": 88,
         "ci": [
-          156.52,
-          160.42
+          156.59,
+          160.4
         ],
         "source": "epoch",
         "name": "Kimi K3"
@@ -5949,11 +6007,11 @@
     },
     "openai/gpt-oss-120b": {
       "capabilities": {
-        "value": 140.27,
+        "value": 140.29,
         "percentile": 49,
         "ci": [
-          138.44,
-          142.04
+          138.33,
+          142.07
         ],
         "source": "epoch",
         "name": "gpt-oss-120b"
@@ -5972,11 +6030,11 @@
     },
     "openai/gpt-oss-20b": {
       "capabilities": {
-        "value": 135.11,
+        "value": 135.13,
         "percentile": 42,
         "ci": [
-          132.6,
-          137.43
+          132.61,
+          137.47
         ],
         "source": "epoch",
         "name": "gpt-oss-20b"
@@ -5995,11 +6053,11 @@
     },
     "zhipuai/glm-5.1": {
       "capabilities": {
-        "value": 150.66,
+        "value": 150.67,
         "percentile": 70,
         "ci": [
-          148.7,
-          152.73
+          148.76,
+          152.63
         ],
         "source": "epoch",
         "name": "GLM-5.1"
@@ -6024,11 +6082,11 @@
     },
     "zhipuai/glm-5.2": {
       "capabilities": {
-        "value": 153.09,
+        "value": 153.1,
         "percentile": 76,
         "ci": [
-          151.52,
-          154.85
+          151.49,
+          154.88
         ],
         "source": "epoch",
         "name": "GLM-5.2"
@@ -6053,18 +6111,18 @@
     },
     "zhipuai/glm-5.3": {
       "capabilities": {
-        "value": 156.94,
-        "percentile": 84,
+        "value": 156.97,
+        "percentile": 85,
         "ci": [
-          155.05,
-          159
+          155.08,
+          159.06
         ],
         "source": "epoch",
         "name": "GLM-5.3"
       },
       "math": {
         "value": 0.7239,
-        "percentile": 59,
+        "percentile": 60,
         "source": "epoch",
         "name": "GLM-5.3"
       },
@@ -6082,11 +6140,11 @@
     },
     "zhipuai/glm-5.3-flash": {
       "capabilities": {
-        "value": 153.66,
+        "value": 153.64,
         "percentile": 77,
         "ci": [
-          152.03,
-          155.41
+          151.97,
+          155.4
         ],
         "source": "epoch",
         "name": "GLM-5.3-Flash"
@@ -6122,52 +6180,52 @@
         {
           "family": "Claude Sonnet",
           "name": "Claude Sonnet 5.5",
-          "value": 165.82
+          "value": 165.74
         },
         {
           "family": "Claude Haiku",
           "name": "Claude Haiku 5.5",
-          "value": 160.01
+          "value": 160.1
         },
         {
           "family": "Claude Fable",
           "name": "Claude Fable 5.2",
-          "value": 172.26
+          "value": 172.06
         },
         {
           "family": "GPT Astra",
           "name": "GPT-6.3 Astra",
-          "value": 174.91
+          "value": 175.08
         },
         {
           "family": "GPT Sol",
           "name": "GPT-6.2 Sol",
-          "value": 167.49
+          "value": 168.18
         },
         {
           "family": "GPT Terra",
           "name": "GPT-6.1 Terra",
-          "value": 166.65
+          "value": 166.77
         },
         {
           "family": "GPT Luna",
           "name": "GPT-6 Luna",
-          "value": 156.63
+          "value": 156.65
         },
         {
           "family": "Gemini Argon",
           "name": "Gemini 4 Argon",
-          "value": 165.78
+          "value": 166.1
         },
         {
           "family": "Gemini Flash",
           "name": "Gemini 3.8 Flash",
-          "value": 158.56
+          "value": 158.55
         },
         {
           "family": "Best open weights",
           "name": "Kimi K3.1 Pro",
-          "value": 160.82
+          "value": 160.9
         }
       ]
     },
@@ -6286,8 +6344,8 @@
         },
         {
           "family": "Best open weights",
-          "name": "Kimi K3.1 Pro",
-          "value": 0.8236
+          "name": "Tencent Hy4",
+          "value": 0.8753
         }
       ]
     }
